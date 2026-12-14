@@ -70,7 +70,8 @@ def get_database_files(csv_version: int = 2):
         raise ValueError('what kind of csv file to get from database?')
 
     ssh_cmd = [
-        'ssh', 'hpcr7-vis6',
+        # 'ssh', 'hpcr7-vis6',
+        'ssh', 'hpcr7-vis1',
         ' && '.join(cmds)
     ]
 

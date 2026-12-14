@@ -10,7 +10,7 @@ Steps to run it (the activated env must include psycopg2):
     source your_env/bin/activate
     python download_database_table.py --database_name CMIP7_CanESM5.1
 
-get_validation_statuses.py call this script to query the database for csv_version = 2.
+get_validation_statuses.py calls this script to query the database for csv_version = 2.
 '''
 
 import argparse
@@ -89,6 +89,8 @@ def main( database_name, **extras ):
     # get a list of all model runs used to aggregate variable statuses
     query = "SELECT DISTINCT source_run FROM relation_variable_diagnostics;"
     source_runs = query_db( engine, query )
+
+    print(source_runs)
 
     if len( source_runs )==1:
         source_run = source_runs[0]
