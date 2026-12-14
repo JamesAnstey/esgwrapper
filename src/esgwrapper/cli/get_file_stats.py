@@ -32,6 +32,12 @@ def parse_args():
     parser.add_argument('-o', '--outfile', type=str, default=DEFAULT_OUTFILE,
                         help=f'output file (json), default: {DEFAULT_OUTFILE}')
 
+    parser.add_argument('-id', '--dataset-ids', type=str,
+                        help='dataset ids to use: comma-separated list, or file listing datasets')
+
+    parser.add_argument('-p', '--path', type=str,
+                        help='specifiy top-level path, and then dataset paths will be created from dataset ids')
+
     parser.add_argument('-c', '--chksum', action='store_true', default=False,
                         help='compute file chksum')
     parser.add_argument('-ct', '--chksum-type', type=str, default=DEFAULT_CHKSUM_TYPE,
@@ -59,10 +65,27 @@ def main():
 
     datasets = inventory['datasets']
     dataset_ids = sorted(datasets.keys(), key=str.lower)
+    if args.dataset_ids:
+        if os.path.exists(args.dataset_ids):
+            with open(args.dataset_ids) as f:
+                dataset_ids = f.readlines()
+        else:
+            dataset_ids = args.dataset_ids.split(',')
+        dataset_ids = [s.strip() for s in dataset_ids]
     if args.number:
         dataset_ids = dataset_ids[:args.number]
     datasets = OrderedDict({s : datasets[s] for s in dataset_ids})
     del dataset_ids
+
+    if args.path:
+        for dataset_id, info in datasets.items():
+            # Convert dataset_id to a path.
+            # For CMIP7 it's fine to just replace periods with slashes.
+            # To do this more robustly, the project-specific dataset path template from the config-publish file should be used.
+            dataset_path = dataset_id.replace('.','/')
+            # Create full dataset path.
+            # os.path functions are used here to keep the path as a string (for json serialization of the output, below).
+            info['path'] = os.path.normpath(os.path.join(args.path, dataset_path))
 
     file_stats = OrderedDict()
     for dataset_id, info in datasets.items():
