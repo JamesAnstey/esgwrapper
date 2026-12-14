@@ -636,6 +636,7 @@ def check_a4d_validation_status(datasets, validation_file):
     # Log any rejections.
     exclude_datasets = []
     exclude_variables = set()
+    variables_with_no_validation_version = set()
     for dataset_id, info in datasets.items():
         var_name = cmip7_compound_name_without_realm(info['params'])
         model = info['params']['source_id']
@@ -645,8 +646,12 @@ def check_a4d_validation_status(datasets, validation_file):
             exclude_datasets.append(dataset_id)
             exclude_variables.add(cmip7_compound_name(var_info))
         dataset_version = info['params']['version']  # dataset version found in the inventory
+        assert dataset_version != '', f'Inventory found empty version string for variable {var_name}'
         if var_info['version'] != dataset_version:
-            assert var_info['version'] != '', 'Was CSV_VERSION=2 used in get_validation_statuses.py?'
+            # assert var_info['version'] != '', 'Was CSV_VERSION=2 used in get_validation_statuses.py?'
+            if var_info['version'] == '':
+                # print(f'Empty version string for variable {var_name} in validation database')
+                variables_with_no_validation_version.add(cmip7_compound_name(var_info))
             logger.info(f' {var_name} incorrect version {dataset_version} for {model}, discarding dataset: {dataset_id}')
             exclude_datasets.append(dataset_id)
             exclude_variables.add(cmip7_compound_name(var_info))
@@ -660,6 +665,13 @@ def check_a4d_validation_status(datasets, validation_file):
         msg = f'{len(exclude_variables)} unapproved variables from {len(exclude_datasets)} datasets were excluded'
         print(f'WARNING: {msg}')
         logger.info(f' * VALIDATION FAILURE * {msg}')
+
+    if len(variables_with_no_validation_version) > 0:
+        print(f'Skipped {len(variables_with_no_validation_version)} variables that had no validation version recorded')
+        outfile = 'variables_with_no_validation_version.txt'
+        with open(outfile, 'w') as f:
+            f.write('\n'.join(sorted(variables_with_no_validation_version)))
+            print(f'Wrote {outfile}')
 
 
 def check_mapfile(mapfile: str | Path, dataset_info: dict) -> bool:

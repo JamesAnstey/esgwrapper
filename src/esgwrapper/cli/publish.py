@@ -701,6 +701,7 @@ def main():
             if not os.path.exists(cmd_args['mapfile']):
                 print('Mapfile not found: ' + cmd_args['mapfile'])
                 continue
+            # Check that mapfile is up to date
             if not check_mapfile(cmd_args['mapfile'], info):
                 print('Mapfile validation failed: ' + cmd_args['mapfile'])
                 continue
