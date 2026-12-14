@@ -634,7 +634,7 @@ def check_a4d_validation_status(datasets, validation_file):
 
     # Go through datasets and exclude any that are not approved or have incorrect version.
     # Log any rejections.
-    exclude_datasets = []
+    exclude_datasets = set()
     exclude_variables = set()
     variables_with_no_validation_version = set()
     for dataset_id, info in datasets.items():
@@ -643,7 +643,7 @@ def check_a4d_validation_status(datasets, validation_file):
         var_info = variable_status[model][var_name]  # if variable is published, it must have an entry
         if var_info['aggregate_status'] != 'approved':
             logger.info(f' {var_name} not approved for {model}, discarding dataset: {dataset_id}')
-            exclude_datasets.append(dataset_id)
+            exclude_datasets.add(dataset_id)
             exclude_variables.add(cmip7_compound_name(var_info))
         dataset_version = info['params']['version']  # dataset version found in the inventory
         assert dataset_version != '', f'Inventory found empty version string for variable {var_name}'
@@ -653,7 +653,7 @@ def check_a4d_validation_status(datasets, validation_file):
                 # print(f'Empty version string for variable {var_name} in validation database')
                 variables_with_no_validation_version.add(cmip7_compound_name(var_info))
             logger.info(f' {var_name} incorrect version {dataset_version} for {model}, discarding dataset: {dataset_id}')
-            exclude_datasets.append(dataset_id)
+            exclude_datasets.add(dataset_id)
             exclude_variables.add(cmip7_compound_name(var_info))
     for dataset_id in exclude_datasets:
         datasets.pop(dataset_id)
