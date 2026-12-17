@@ -139,7 +139,7 @@ def main():
             filename = f'variable_status_{database_name[model]}_v3.csv'
         else:
             raise ValueError(CSV_VERSION)
-        print(f'Loading variable validation statuses for {model} from {filename}')
+        print(f'\nLoading variable validation statuses for {model} from {filename}')
         file_mod_time = datetime.fromtimestamp(os.stat(filename).st_mtime, tz=UTC)
 
         csv_reader, columns = None, None
@@ -207,6 +207,31 @@ def main():
             'no. of variables': len(var_names),
             'no. of variables by status': vars_by_status,
         })
+
+        # Warn user if any variable does not have a defined validation status
+        vars_without_status = set()
+        for var_name, var_info in var_status.items():
+            if var_info['aggregate_status'].strip() == '':
+                vars_without_status.add(var_name)
+        if len(vars_without_status) == 0:
+            print(f'For {model}, all variables have a defined validation status')
+        else:
+            print(f'For {model}, {len(vars_without_status)} variables have no defined validation status:')
+            for var_name in sorted(vars_without_status):
+                print(f'  {var_name}')
+
+        # Warn user if any variable does not have a defined version
+        vars_without_version = set()
+        for var_name, var_info in var_status.items():
+            if var_info['version'].strip() == '':
+                vars_without_version.add(var_name)
+        if len(vars_without_version) == 0:
+            print(f'For {model}, all variables have a defined version')
+        else:
+            print(f'For {model}, {len(vars_without_version)} variables have no defined version:')
+            for var_name in sorted(vars_without_version):
+                print(f'  {var_name}')
+
         del var_names, var_status
 
     out = OrderedDict({
@@ -219,7 +244,7 @@ def main():
     outfile = 'validation_status.json'
     with open(outfile, 'w') as f:
         json.dump(out, f, indent=4)
-        print(f'Wrote {outfile}')
+        print(f'\nWrote {outfile}')
 
 if __name__ == '__main__':
     main()
