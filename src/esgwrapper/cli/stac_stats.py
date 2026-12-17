@@ -145,6 +145,10 @@ def main():
                     Total size: {total_size} bytes, {total_size_str}
                 ''')
             print(msg)
+        msg = dedent(f'''\
+            Total number of models: {len(models)}
+            ''')
+        print(msg)
 
     if args.validation_file and not args.no_validation:
         # Check validation status of published variables
