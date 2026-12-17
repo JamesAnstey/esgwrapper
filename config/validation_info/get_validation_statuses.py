@@ -22,8 +22,8 @@ import subprocess
 from collections import OrderedDict
 from datetime import datetime, UTC
 
-# See get_database_files() for what CSV_VERSION means
-CSV_VERSION = 2
+# See docstring of function get_database_files() in this module for what CSV_VERSION means
+CSV_VERSION = 3
 
 def parse_args():
     parser = argparse.ArgumentParser(
@@ -36,16 +36,18 @@ def parse_args():
 
     return parser.parse_args()
 
-def get_database_files(csv_version: int = 2):
+def get_database_files(csv_version: int = 3):
     '''
     Get csv files from validation database.
+    csv_method = 3 should be used, since csv_method = 1 does not include a version for each variable.
 
     csv_method = 1 produces a csv file with these columns:
         uid,cmip7_compound_name,aggregate_status
         8b97fe6e-4a5b-11e6-9cd2-ac72891c3257,atmos.utendwtem.tavg-p39-hy-air.day.glb,approved
         71291d86-faa7-11e6-bfb7-ac72891c3257,seaIce.sieqthick.tavg-u-hxy-si.mon.glb,approved
         ...
-    csv_method = 2 produces a csv file with these columns:
+    
+    csv_method = 3 produces a csv file with these columns:
         uid,aggregate_status,cmip7_compound_name,source_run,diagnostic_config_hash,source_filepath,CMOR_output_version
         83bbfc68-7f07-11ef-9308-b1dd71e64bec,approved,ocean.friver.tavg-u-hxy-sea.3hr.glb,v51-c7-jl31-hist-p,32193eff0cf7c5c3604471e2429958d6ebaaec09079ae2a931db82aeb2e83a17,/home/rrd001/site7/canesm_runs/v51-c7-jl31-hist-p/data/nc_output/MIP-DRS7/CMIP7/CMIP/CCCma/CanESM5-1/historical/r1i1p2f1/glb/3hr/friver/tavg-u-hxy-sea/g127/v20260723/friver_tavg-u-hxy-sea_3hr_glb_g127_CanESM5-1_historical_r1i1p2f1_185001010130-185012312230.nc,v20260723
         19bebf2a-81b1-11e6-92de-ac72891c3257,approved,aerosol.abs550aer.tavg-u-hxy-u.mon.glb,v51-c7-jl31-hist-p,0a73879c41ee960653d2c5d59233a76adef3269dbfa73940e1135e7120194d22,/home/rrd001/site7/canesm_runs/v51-c7-jl31-hist-p/data/nc_output/MIP-DRS7/CMIP7/CMIP/CCCma/CanESM5-1/historical/r1i1p2f1/glb/mon/abs550aer/tavg-u-hxy-u/g120/v20190429/abs550aer_tavg-u-hxy-u_mon_glb_g120_CanESM5-1_historical_r1i1p2f1_185001-185012.nc,v20190429
@@ -54,12 +56,16 @@ def get_database_files(csv_version: int = 2):
     print('Fetching variable statuses from A4D validation database')
     cwd = os.getcwd()
     if csv_version == 1:
+        # ver 1 does not include variable (dataset) versions, so it should not be used.
         cmds = [
             f'cd {cwd}',
             'source postgresql_export.sh',
             './download_validation_files.sh'
         ]
-    elif csv_version == 2:
+    elif csv_version in [2, 3]:
+        # csv_version = 2 was an earlier version of csv_version = 3.
+        # ver 3 fixes a problem that ver 2 had in not always getting a version for each dataset.
+        # ver 2 should no longer be used.
         cmds = [
             f'cd {cwd}',
             'source /fs/homeu3/eccc/crd/ords/cccma/rja001/venv/esgwrapper/bin/activate',
@@ -69,6 +75,8 @@ def get_database_files(csv_version: int = 2):
     else:
         raise ValueError('what kind of csv file to get from database?')
 
+    # The target machine should be the one the database cluster runs on.
+    # As of Nov or Dec 2026 this is hpcr7-vis1.
     ssh_cmd = [
         # 'ssh', 'hpcr7-vis6',
         'ssh', 'hpcr7-vis1',
@@ -105,9 +113,15 @@ def main():
     args = parse_args()
 
     if not args.no_database:
+        # Query database to produce csv files giving variable validation statuses
         get_database_files(CSV_VERSION)
 
     models = ['CanESM5-1', 'CanESM6-0-MR']
+    database_name = {
+        # Mapping from source_id to the database names in the A4D validation database cluster
+        'CanESM5-1': 'CMIP7_CanESM5.1',
+        'CanESM6-0-MR': 'CMIP7_CanESM6.0'
+    }
 
     date_run = datetime.now(UTC)
     time_fmt = '%d %b %Y %H:%M:%S UTC'
@@ -118,9 +132,11 @@ def main():
     check_columns_of_duplicates = ['uid', 'aggregate_status', 'cmip7_compound_name']
     for model in sorted(models, key=str.lower):
         if CSV_VERSION == 1:
-            filename = f'variable_status_CMIP7_{model}.csv'
+            filename = f'variable_status_{database_name[model]}.csv'
         elif CSV_VERSION == 2:
-            filename = f'variable_status_CMIP7_{model}_v2.csv'
+            filename = f'variable_status_{database_name[model]}_v2.csv'
+        elif CSV_VERSION == 3:
+            filename = f'variable_status_{database_name[model]}_v3.csv'
         else:
             raise ValueError(CSV_VERSION)
         print(f'Loading variable validation statuses for {model} from {filename}')
@@ -146,7 +162,7 @@ def main():
                     var_info[new] = var_info[old]
                     var_info.pop(old)
             if 'version' not in var_info:
-                # CSV_VERSION = 1 does not include the dataset version, CSV_VERSION = 2
+                # CSV_VERSION = 1 does not include the dataset version, CSV_VERSION = 3 does
                 assert CSV_VERSION == 1
                 var_info['version'] = ''
 
@@ -161,8 +177,8 @@ def main():
             if var_name not in var_status:
                var_status[var_name] = var_info
             else:
-                # For CSV_VERSION=2, a variable can appear more than once in the csv file.
-                # Check that its essential parameters agree with the previous entry.
+                # If a variable appears more than once in the csv file, check that its essential
+                # parameters agree with the previous entry.
                 var_info_existing = var_status[var_name]
                 assert all([var_info[c] == var_info_existing[c] for c in check_columns_of_duplicates]), \
                            f'Unexpected column differences for {var_name}'
