@@ -22,16 +22,26 @@ import subprocess
 from collections import OrderedDict
 from datetime import datetime, UTC
 
-# CSV_VERSION specifies
+# CSV_VERSION specifies the format of csv file produced by download_database_table.py.
 # get_database_files() docstring says what the specific values of CSV_VERSION mean.
 CSV_VERSION = 3
 
-
+# DATABASE_NAME maps from source_id (model name) to the database names in the A4D validation database.
+# The database names are used in the names of csv files produced by download_database_table.py.
 DATABASE_NAME = {
-    # Mapping from source_id (model name) to the database names in the A4D validation database.
-    # The database names are used in the csv file names.
     'CanESM5-1': 'CMIP7_CanESM5.1',
     'CanESM6-0-MR': 'CMIP7_CanESM6.0'
+}
+
+# VERSION_ALIAS specifies version strings to replace in the output json file.
+# Use case: when a model run with older version strings is used for validation, but the version string
+# corresponding to the variables from that run is updated in the CCCma tables.
+# It should not normally be needed, but for CanESM6-0-MR was need because an early validation run still
+# used the old v20190429 string from CanESM5.
+VERSION_ALIAS = {
+    'CanESM6-0-MR': {
+        'v20190429': 'v20260629'
+    }
 }
 
 def parse_args():
@@ -141,6 +151,7 @@ def main():
     variable_status = OrderedDict()
     model_info = OrderedDict()
     check_columns_of_duplicates = ['uid', 'aggregate_status', 'cmip7_compound_name']
+    # Note, 'version' should not be included in check_columns_of_duplicates, a separate check on 'version' is done.
     for model in sorted(models, key=str.lower):
         if CSV_VERSION == 1:
             filename = f'variable_status_{DATABASE_NAME[model]}.csv'
@@ -176,6 +187,9 @@ def main():
                 # CSV_VERSION = 1 does not include the dataset version, CSV_VERSION = 3 does
                 assert CSV_VERSION == 1
                 var_info['version'] = ''
+            if model in VERSION_ALIAS and 'version' in var_info:
+                if var_info['version'] in VERSION_ALIAS[model]:
+                    var_info['version'] = VERSION_ALIAS[model][var_info['version']]
 
         # Set metadata parameters and create dict keyed by variable name for this model
         var_status = {}
@@ -192,7 +206,16 @@ def main():
                 # parameters agree with the previous entry.
                 var_info_existing = var_status[var_name]
                 assert all([var_info[c] == var_info_existing[c] for c in check_columns_of_duplicates]), \
-                           f'Unexpected column differences for {var_name}'
+                           f'Unexpected column differences for {model} {var_name}'
+                if 'version' in var_info:
+                    if var_info['version'] > var_info_existing['version']:
+                        # If a duplicate exists at a more recent version, use it at the authoritative entry.
+                        # The CSV_VERSION=3 file seems sorted so that more recent versions occur earlier in the file.
+                        # If that's always the case then this check is not strictly needed. But I don't want to assume
+                        # it will always hold (that could be fragile!) hence this check.
+                        print(f'For {model}, {var_name} version updated from {var_info_existing["version"]}' + 
+                              f' to {var_info["version"]}')
+                        var_info_existing['version'] = var_info['version']
         del var_list
 
         # Retain only desired variable info
