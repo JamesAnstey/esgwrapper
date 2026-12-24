@@ -22,8 +22,17 @@ import subprocess
 from collections import OrderedDict
 from datetime import datetime, UTC
 
-# See docstring of function get_database_files() in this module for what CSV_VERSION means
+# CSV_VERSION specifies
+# get_database_files() docstring says what the specific values of CSV_VERSION mean.
 CSV_VERSION = 3
+
+
+DATABASE_NAME = {
+    # Mapping from source_id (model name) to the database names in the A4D validation database.
+    # The database names are used in the csv file names.
+    'CanESM5-1': 'CMIP7_CanESM5.1',
+    'CanESM6-0-MR': 'CMIP7_CanESM6.0'
+}
 
 def parse_args():
     parser = argparse.ArgumentParser(
@@ -36,18 +45,20 @@ def parse_args():
 
     return parser.parse_args()
 
-def get_database_files(csv_version: int = 3):
+def get_database_files(models: list[str], csv_version: int = 3):
     '''
     Get csv files from validation database.
-    csv_method = 3 should be used, since csv_method = 1 does not include a version for each variable.
+    csv_version = 3 should be used, since csv_version = 1 does not include a version for each variable.
 
-    csv_method = 1 produces a csv file with these columns:
+    csv_version = 1 produces a csv file with these columns:
         uid,cmip7_compound_name,aggregate_status
         8b97fe6e-4a5b-11e6-9cd2-ac72891c3257,atmos.utendwtem.tavg-p39-hy-air.day.glb,approved
         71291d86-faa7-11e6-bfb7-ac72891c3257,seaIce.sieqthick.tavg-u-hxy-si.mon.glb,approved
         ...
     
-    csv_method = 3 produces a csv file with these columns:
+    csv_version = 2 was an earlier version of csv_version = 3. csv_version = 2 should not be used.
+
+    csv_version = 3 produces a csv file with these columns:
         uid,aggregate_status,cmip7_compound_name,source_run,diagnostic_config_hash,source_filepath,CMOR_output_version
         83bbfc68-7f07-11ef-9308-b1dd71e64bec,approved,ocean.friver.tavg-u-hxy-sea.3hr.glb,v51-c7-jl31-hist-p,32193eff0cf7c5c3604471e2429958d6ebaaec09079ae2a931db82aeb2e83a17,/home/rrd001/site7/canesm_runs/v51-c7-jl31-hist-p/data/nc_output/MIP-DRS7/CMIP7/CMIP/CCCma/CanESM5-1/historical/r1i1p2f1/glb/3hr/friver/tavg-u-hxy-sea/g127/v20260723/friver_tavg-u-hxy-sea_3hr_glb_g127_CanESM5-1_historical_r1i1p2f1_185001010130-185012312230.nc,v20260723
         19bebf2a-81b1-11e6-92de-ac72891c3257,approved,aerosol.abs550aer.tavg-u-hxy-u.mon.glb,v51-c7-jl31-hist-p,0a73879c41ee960653d2c5d59233a76adef3269dbfa73940e1135e7120194d22,/home/rrd001/site7/canesm_runs/v51-c7-jl31-hist-p/data/nc_output/MIP-DRS7/CMIP7/CMIP/CCCma/CanESM5-1/historical/r1i1p2f1/glb/mon/abs550aer/tavg-u-hxy-u/g120/v20190429/abs550aer_tavg-u-hxy-u_mon_glb_g120_CanESM5-1_historical_r1i1p2f1_185001-185012.nc,v20190429
@@ -69,9 +80,11 @@ def get_database_files(csv_version: int = 3):
         cmds = [
             f'cd {cwd}',
             'source /fs/homeu3/eccc/crd/ords/cccma/rja001/venv/esgwrapper/bin/activate',
-            'python download_database_table.py --database_name CMIP7_CanESM5.1',
-            'python download_database_table.py --database_name CMIP7_CanESM6.0'
         ]
+        for model in models:
+            cmds.append(
+                f'python download_database_table.py --database_name {DATABASE_NAME[model]}',
+            )
     else:
         raise ValueError('what kind of csv file to get from database?')
 
@@ -112,31 +125,29 @@ def parse_cmip7_compound_name(var_name: str) -> dict:
 def main():
     args = parse_args()
 
+    # Specify source_id's (model names) to process.
+    # Each must correspond to a csv file generated from the A4D validation database.
+    models = ['CanESM5-1', 'CanESM6-0-MR']
+
     if not args.no_database:
         # Query database to produce csv files giving variable validation statuses
-        get_database_files(CSV_VERSION)
-
-    models = ['CanESM5-1', 'CanESM6-0-MR']
-    database_name = {
-        # Mapping from source_id to the database names in the A4D validation database cluster
-        'CanESM5-1': 'CMIP7_CanESM5.1',
-        'CanESM6-0-MR': 'CMIP7_CanESM6.0'
-    }
+        get_database_files(models, CSV_VERSION)
 
     date_run = datetime.now(UTC)
     time_fmt = '%d %b %Y %H:%M:%S UTC'
     date_run_str = date_run.strftime(time_fmt)
 
+    # For each model, get validation info from the csv files exported from the database.
     variable_status = OrderedDict()
     model_info = OrderedDict()
     check_columns_of_duplicates = ['uid', 'aggregate_status', 'cmip7_compound_name']
     for model in sorted(models, key=str.lower):
         if CSV_VERSION == 1:
-            filename = f'variable_status_{database_name[model]}.csv'
+            filename = f'variable_status_{DATABASE_NAME[model]}.csv'
         elif CSV_VERSION == 2:
-            filename = f'variable_status_{database_name[model]}_v2.csv'
+            filename = f'variable_status_{DATABASE_NAME[model]}_v2.csv'
         elif CSV_VERSION == 3:
-            filename = f'variable_status_{database_name[model]}_v3.csv'
+            filename = f'variable_status_{DATABASE_NAME[model]}_v3.csv'
         else:
             raise ValueError(CSV_VERSION)
         print(f'\nLoading variable validation statuses for {model} from {filename}')
