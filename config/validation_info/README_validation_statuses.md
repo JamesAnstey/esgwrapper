@@ -56,3 +56,35 @@ Information about each variable is stored as follows:
 ```
 `aggregate_status` is output from the A4D validation system and indicates if the variable is approved.
 If the status is anything other than `"approved"`, the variable should not be published.
+
+
+## How update validation history
+
+To create or update the `validation_history.json` file:
+```bash
+ ./update_validation_history.py validation_status.json
+```
+`validation_history.json` has this structure:
+```json
+{
+    "CanESM5-1": {
+
+        "atmos.tntr.tavg-al-hxy-u.mon.glb": [
+            {
+                "version": "v20190429",
+                "aggregate_status": "approved",
+                "provenance file": "variable_status_CMIP7_CanESM5-1_v2.csv",
+                "provenance file timestamp": "03 Oct 2026 07:32:38 UTC"
+            },
+            {
+                "version": "v20261118",
+                "aggregate_status": "approved",
+                "provenance file": "variable_status_CMIP7_CanESM5.1_v3.csv",
+                "provenance file timestamp": "24 Dec 2026 19:43:33 UTC"
+            }
+        ],
+
+```
+Each time a `validation_status.json` is processed, any updates are added to the version history list for each varable for each model.
+If an entry is identical to a previous one it won't be added.
+The entries are sorted by provenance file timestamp.

@@ -641,15 +641,18 @@ def check_a4d_validation_status(datasets, validation_file):
         var_name = cmip7_compound_name_without_realm(info['params'])
         model = info['params']['source_id']
         var_info = variable_status[model][var_name]  # if variable is published, it must have an entry
+        # If variable status is anything other than "approved", discard the dataset.
         if var_info['aggregate_status'] != 'approved':
             logger.info(f' {var_name} not approved for {model}, discarding dataset: {dataset_id}')
             exclude_datasets.add(dataset_id)
             exclude_variables.add(cmip7_compound_name(var_info))
         dataset_version = info['params']['version']  # dataset version found in the inventory
+        # The data version from inventory (i.e., from file path on disk) cannot be an empty string. 
         assert dataset_version != '', f'Inventory found empty version string for variable {var_name}'
+        # If version from the validation database doesn't match dataset_version, discard the dataset.
         if var_info['version'] != dataset_version:
             # assert var_info['version'] != '', 'Was CSV_VERSION=2 used in get_validation_statuses.py?'
-            if var_info['version'] == '':
+            if var_info['version'].strip() == '':
                 # print(f'Empty version string for variable {var_name} in validation database')
                 variables_with_no_validation_version.add(cmip7_compound_name(var_info))
             logger.info(f' {var_name} incorrect version {dataset_version} for {model}, discarding dataset: {dataset_id}')

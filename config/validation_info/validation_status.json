@@ -1,27 +1,26 @@
 {
     "Header": {
-        "date run": "04 Oct 2026 17:48:15 UTC",
+        "date run": "24 Dec 2026 20:20:09 UTC",
         "models": {
             "CanESM5-1": {
-                "provenance file": "variable_status_CMIP7_CanESM5-1_v2.csv",
-                "provenance file timestamp": "03 Oct 2026 07:32:38 UTC",
+                "provenance file": "variable_status_CMIP7_CanESM5.1_v3.csv",
+                "provenance file timestamp": "24 Dec 2026 19:43:33 UTC",
                 "no. of variables": 630,
                 "no. of variables by status": {
-                    "approved": 568,
-                    "rejected": 14,
-                    "under investigation": 9,
-                    "unexamined": 39
+                    "approved": 607,
+                    "rejected": 15,
+                    "unexamined": 8
                 }
             },
             "CanESM6-0-MR": {
-                "provenance file": "variable_status_CMIP7_CanESM6-0-MR_v2.csv",
-                "provenance file timestamp": "03 Oct 2026 07:32:39 UTC",
-                "no. of variables": 731,
+                "provenance file": "variable_status_CMIP7_CanESM6.0_v3.csv",
+                "provenance file timestamp": "24 Dec 2026 19:43:34 UTC",
+                "no. of variables": 742,
                 "no. of variables by status": {
-                    "approved": 660,
-                    "rejected": 9,
-                    "under investigation": 29,
-                    "unexamined": 33
+                    "approved": 700,
+                    "rejected": 11,
+                    "under investigation": 10,
+                    "unexamined": 21
                 }
             }
         }
@@ -66,7 +65,7 @@
             },
             "aerosol.ccldncl.tavg-u-hxy-ccl.day.glb": {
                 "aggregate_status": "rejected",
-                "version": "",
+                "version": "v20190429",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "aerosol.ccldncl.tavg-u-hxy-ccl.day.glb",
                 "realm": "aerosol",
@@ -78,7 +77,7 @@
             },
             "aerosol.cdnc.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "aerosol.cdnc.tavg-al-hxy-u.mon.glb",
                 "realm": "aerosol",
@@ -234,7 +233,7 @@
             },
             "aerosol.mmrbc.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "aerosol.mmrbc.tavg-al-hxy-u.mon.glb",
                 "realm": "aerosol",
@@ -246,7 +245,7 @@
             },
             "aerosol.mmrdust.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "aerosol.mmrdust.tavg-al-hxy-u.mon.glb",
                 "realm": "aerosol",
@@ -258,7 +257,7 @@
             },
             "aerosol.mmroa.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "aerosol.mmroa.tavg-al-hxy-u.mon.glb",
                 "realm": "aerosol",
@@ -270,7 +269,7 @@
             },
             "aerosol.mmrso4.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "aerosol.mmrso4.tavg-al-hxy-u.mon.glb",
                 "realm": "aerosol",
@@ -282,7 +281,7 @@
             },
             "aerosol.mmrss.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "aerosol.mmrss.tavg-al-hxy-u.mon.glb",
                 "realm": "aerosol",
@@ -318,7 +317,7 @@
             },
             "aerosol.od550csaer.tavg-u-hxy-u.mon.glb": {
                 "aggregate_status": "rejected",
-                "version": "",
+                "version": "v20190429",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "aerosol.od550csaer.tavg-u-hxy-u.mon.glb",
                 "realm": "aerosol",
@@ -414,7 +413,7 @@
             },
             "aerosol.so2.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "aerosol.so2.tavg-al-hxy-u.mon.glb",
                 "realm": "aerosol",
@@ -582,7 +581,7 @@
             },
             "atmos.bldep.tavg-u-hxy-u.1hr.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261029",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.bldep.tavg-u-hxy-u.1hr.glb",
                 "realm": "atmos",
@@ -702,7 +701,7 @@
             },
             "atmos.cl.tavg-al-hxy-u.day.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.cl.tavg-al-hxy-u.day.glb",
                 "realm": "atmos",
@@ -714,7 +713,7 @@
             },
             "atmos.cl.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.cl.tavg-al-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -882,7 +881,7 @@
             },
             "atmos.cli.tavg-al-hxy-u.day.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.cli.tavg-al-hxy-u.day.glb",
                 "realm": "atmos",
@@ -894,7 +893,7 @@
             },
             "atmos.cli.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.cli.tavg-al-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -918,7 +917,7 @@
             },
             "atmos.clis.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.clis.tavg-al-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -1001,7 +1000,7 @@
                 "uid": "e0ab3896-4b7f-11e7-903f-5404a60d96b5"
             },
             "atmos.clivimodis.tavg-u-hxy-u.mon.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "rejected",
                 "version": "v20260721",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.clivimodis.tavg-u-hxy-u.mon.glb",
@@ -1013,7 +1012,7 @@
                 "uid": "83bbfbdc-7f07-11ef-9308-b1dd71e64bec"
             },
             "atmos.clmisr.tavg-h16-hxy-air.mon.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260723",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.clmisr.tavg-h16-hxy-air.mon.glb",
@@ -1038,7 +1037,7 @@
             },
             "atmos.cls.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.cls.tavg-al-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -1085,7 +1084,7 @@
                 "uid": "baaad7e0-e5dd-11e5-8482-ac72891c3257"
             },
             "atmos.clt.tpt-u-hxy-u.3hr.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260721",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.clt.tpt-u-hxy-u.3hr.glb",
@@ -1158,7 +1157,7 @@
             },
             "atmos.clw.tavg-al-hxy-u.day.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.clw.tavg-al-hxy-u.day.glb",
                 "realm": "atmos",
@@ -1170,7 +1169,7 @@
             },
             "atmos.clw.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.clw.tavg-al-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -1194,7 +1193,7 @@
             },
             "atmos.clws.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.clws.tavg-al-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -1253,7 +1252,7 @@
                 "uid": "e0ab40e8-4b7f-11e7-903f-5404a60d96b5"
             },
             "atmos.clwvimodis.tavg-u-hxy-u.mon.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "rejected",
                 "version": "v20260721",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.clwvimodis.tavg-u-hxy-u.mon.glb",
@@ -1265,8 +1264,8 @@
                 "uid": "83bbfbd7-7f07-11ef-9308-b1dd71e64bec"
             },
             "atmos.co2.tavg-al-hxy-u.mon.glb": {
-                "aggregate_status": "unexamined",
-                "version": "v20260721",
+                "aggregate_status": "approved",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.co2.tavg-al-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -1314,7 +1313,7 @@
             },
             "atmos.edt.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.edt.tavg-al-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -1398,7 +1397,7 @@
             },
             "atmos.evu.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.evu.tavg-al-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -1409,8 +1408,8 @@
                 "uid": "a94c9fc0-817c-11e6-a4e2-5404a60d96b5"
             },
             "atmos.hfls.tavg-u-hxy-u.1hr.glb": {
-                "aggregate_status": "unexamined",
-                "version": "v20260721",
+                "aggregate_status": "approved",
+                "version": "v20261029",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.hfls.tavg-u-hxy-u.1hr.glb",
                 "realm": "atmos",
@@ -1457,8 +1456,8 @@
                 "uid": "baaefe2e-e5dd-11e5-8482-ac72891c3257"
             },
             "atmos.hfss.tavg-u-hxy-u.1hr.glb": {
-                "aggregate_status": "unexamined",
-                "version": "v20260721",
+                "aggregate_status": "approved",
+                "version": "v20261029",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.hfss.tavg-u-hxy-u.1hr.glb",
                 "realm": "atmos",
@@ -1518,7 +1517,7 @@
             },
             "atmos.hur.tavg-al-hxy-u.day.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.hur.tavg-al-hxy-u.day.glb",
                 "realm": "atmos",
@@ -1530,7 +1529,7 @@
             },
             "atmos.hur.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.hur.tavg-al-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -1602,7 +1601,7 @@
             },
             "atmos.hurs.tavg-h2m-hxy-u.1hr.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261029",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.hurs.tavg-h2m-hxy-u.1hr.glb",
                 "realm": "atmos",
@@ -1613,7 +1612,7 @@
                 "uid": "83bbfbc7-7f07-11ef-9308-b1dd71e64bec"
             },
             "atmos.hurs.tavg-h2m-hxy-u.6hr.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260721",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.hurs.tavg-h2m-hxy-u.6hr.glb",
@@ -1686,7 +1685,7 @@
             },
             "atmos.hus.tavg-al-hxy-u.day.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.hus.tavg-al-hxy-u.day.glb",
                 "realm": "atmos",
@@ -1698,7 +1697,7 @@
             },
             "atmos.hus.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.hus.tavg-al-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -1734,7 +1733,7 @@
             },
             "atmos.hus.tpt-al-hxy-u.6hr.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.hus.tpt-al-hxy-u.6hr.glb",
                 "realm": "atmos",
@@ -1794,7 +1793,7 @@
             },
             "atmos.huss.tpt-h2m-hxy-u.1hr.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261029",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.huss.tpt-h2m-hxy-u.1hr.glb",
                 "realm": "atmos",
@@ -1818,7 +1817,7 @@
             },
             "atmos.intuadse.tavg-u-hxy-u.day.glb": {
                 "aggregate_status": "unexamined",
-                "version": "v20260721",
+                "version": "v20261119",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.intuadse.tavg-u-hxy-u.day.glb",
                 "realm": "atmos",
@@ -1829,8 +1828,8 @@
                 "uid": "80ab7412-a698-11ef-914a-613c0433d878"
             },
             "atmos.intuadse.tavg-u-hxy-u.mon.glb": {
-                "aggregate_status": "under investigation",
-                "version": "v20190429",
+                "aggregate_status": "unexamined",
+                "version": "v20261119",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.intuadse.tavg-u-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -1841,7 +1840,7 @@
                 "uid": "6f691104-9acb-11e6-b7ee-ac72891c3257"
             },
             "atmos.intuaw.tavg-u-hxy-u.day.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260721",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.intuaw.tavg-u-hxy-u.day.glb",
@@ -1853,7 +1852,7 @@
                 "uid": "80ab7414-a698-11ef-914a-613c0433d878"
             },
             "atmos.intuaw.tavg-u-hxy-u.mon.glb": {
-                "aggregate_status": "under investigation",
+                "aggregate_status": "approved",
                 "version": "v20190429",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.intuaw.tavg-u-hxy-u.mon.glb",
@@ -1865,7 +1864,7 @@
                 "uid": "6f690484-9acb-11e6-b7ee-ac72891c3257"
             },
             "atmos.intuaw.tpt-u-hxy-u.6hr.glb": {
-                "aggregate_status": "under investigation",
+                "aggregate_status": "approved",
                 "version": "v20190429",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.intuaw.tpt-u-hxy-u.6hr.glb",
@@ -1878,7 +1877,7 @@
             },
             "atmos.intvadse.tavg-u-hxy-u.day.glb": {
                 "aggregate_status": "unexamined",
-                "version": "v20260721",
+                "version": "v20261119",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.intvadse.tavg-u-hxy-u.day.glb",
                 "realm": "atmos",
@@ -1889,8 +1888,8 @@
                 "uid": "80ab7413-a698-11ef-914a-613c0433d878"
             },
             "atmos.intvadse.tavg-u-hxy-u.mon.glb": {
-                "aggregate_status": "under investigation",
-                "version": "v20190429",
+                "aggregate_status": "unexamined",
+                "version": "v20261119",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.intvadse.tavg-u-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -1901,7 +1900,7 @@
                 "uid": "6f6916a4-9acb-11e6-b7ee-ac72891c3257"
             },
             "atmos.intvaw.tavg-u-hxy-u.day.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260721",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.intvaw.tavg-u-hxy-u.day.glb",
@@ -1913,7 +1912,7 @@
                 "uid": "80ab7415-a698-11ef-914a-613c0433d878"
             },
             "atmos.intvaw.tavg-u-hxy-u.mon.glb": {
-                "aggregate_status": "under investigation",
+                "aggregate_status": "approved",
                 "version": "v20190429",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.intvaw.tavg-u-hxy-u.mon.glb",
@@ -1925,7 +1924,7 @@
                 "uid": "6f690b5a-9acb-11e6-b7ee-ac72891c3257"
             },
             "atmos.intvaw.tpt-u-hxy-u.6hr.glb": {
-                "aggregate_status": "under investigation",
+                "aggregate_status": "approved",
                 "version": "v20190429",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.intvaw.tpt-u-hxy-u.6hr.glb",
@@ -1937,8 +1936,8 @@
                 "uid": "83bbfc50-7f07-11ef-9308-b1dd71e64bec"
             },
             "atmos.jpdftaureicemodis.tavg-u-hxy-u.day.glb": {
-                "aggregate_status": "unexamined",
-                "version": "v20260723",
+                "aggregate_status": "approved",
+                "version": "v20261127",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.jpdftaureicemodis.tavg-u-hxy-u.day.glb",
                 "realm": "atmos",
@@ -1949,8 +1948,8 @@
                 "uid": "8b8a9062-4a5b-11e6-9cd2-ac72891c3257"
             },
             "atmos.jpdftaureicemodis.tavg-u-hxy-u.mon.glb": {
-                "aggregate_status": "unexamined",
-                "version": "v20260723",
+                "aggregate_status": "approved",
+                "version": "v20261127",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.jpdftaureicemodis.tavg-u-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -1961,8 +1960,8 @@
                 "uid": "8b8a61b4-4a5b-11e6-9cd2-ac72891c3257"
             },
             "atmos.jpdftaureliqmodis.tavg-u-hxy-u.day.glb": {
-                "aggregate_status": "unexamined",
-                "version": "v20260723",
+                "aggregate_status": "approved",
+                "version": "v20261127",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.jpdftaureliqmodis.tavg-u-hxy-u.day.glb",
                 "realm": "atmos",
@@ -1973,8 +1972,8 @@
                 "uid": "8b8a8b26-4a5b-11e6-9cd2-ac72891c3257"
             },
             "atmos.jpdftaureliqmodis.tavg-u-hxy-u.mon.glb": {
-                "aggregate_status": "unexamined",
-                "version": "v20260723",
+                "aggregate_status": "approved",
+                "version": "v20261127",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.jpdftaureliqmodis.tavg-u-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -2105,7 +2104,7 @@
                 "uid": "bab125a0-e5dd-11e5-8482-ac72891c3257"
             },
             "atmos.noaahi2m.tmax-h2m-hxy-u.day.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260721",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.noaahi2m.tmax-h2m-hxy-u.day.glb",
@@ -2165,8 +2164,8 @@
                 "uid": "bab31f68-e5dd-11e5-8482-ac72891c3257"
             },
             "atmos.pr.tavg-u-hxy-u.1hr.glb": {
-                "aggregate_status": "unexamined",
-                "version": "v20260721",
+                "aggregate_status": "approved",
+                "version": "v20261029",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.pr.tavg-u-hxy-u.1hr.glb",
                 "realm": "atmos",
@@ -2309,7 +2308,7 @@
                 "uid": "bab42912-e5dd-11e5-8482-ac72891c3257"
             },
             "atmos.prsn.tavg-u-hxy-u.6hr.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260721",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.prsn.tavg-u-hxy-u.6hr.glb",
@@ -2345,7 +2344,7 @@
                 "uid": "bab42b88-e5dd-11e5-8482-ac72891c3257"
             },
             "atmos.prw.tavg-u-hxy-u.3hr.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260721",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.prw.tavg-u-hxy-u.3hr.glb",
@@ -2357,7 +2356,7 @@
                 "uid": "8bb0c1f6-4a5b-11e6-9cd2-ac72891c3257"
             },
             "atmos.prw.tavg-u-hxy-u.day.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260721",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.prw.tavg-u-hxy-u.day.glb",
@@ -2369,7 +2368,7 @@
                 "uid": "8b8fccc6-4a5b-11e6-9cd2-ac72891c3257"
             },
             "atmos.prw.tavg-u-hxy-u.mon.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260721",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.prw.tavg-u-hxy-u.mon.glb",
@@ -2381,7 +2380,7 @@
                 "uid": "bab45df6-e5dd-11e5-8482-ac72891c3257"
             },
             "atmos.prw.tpt-u-hxy-u.3hr.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260721",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.prw.tpt-u-hxy-u.3hr.glb",
@@ -2393,7 +2392,7 @@
                 "uid": "e0ab5254-4b7f-11e7-903f-5404a60d96b5"
             },
             "atmos.prw.tpt-u-hxy-u.6hr.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260721",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.prw.tpt-u-hxy-u.6hr.glb",
@@ -2489,8 +2488,8 @@
                 "uid": "bab48ce0-e5dd-11e5-8482-ac72891c3257"
             },
             "atmos.psl.tpt-u-hxy-u.1hr.glb": {
-                "aggregate_status": "under investigation",
-                "version": "v20190429",
+                "aggregate_status": "approved",
+                "version": "v20261029",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.psl.tpt-u-hxy-u.1hr.glb",
                 "realm": "atmos",
@@ -2526,7 +2525,7 @@
             },
             "atmos.reffclis.tavg-al-hxy-scl.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.reffclis.tavg-al-hxy-scl.mon.glb",
                 "realm": "atmos",
@@ -2538,7 +2537,7 @@
             },
             "atmos.reffclws.tavg-al-hxy-scl.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.reffclws.tavg-al-hxy-scl.mon.glb",
                 "realm": "atmos",
@@ -2561,7 +2560,7 @@
                 "uid": "8b8b2a5e-4a5b-11e6-9cd2-ac72891c3257"
             },
             "atmos.reffsclwtop.tavg-u-hxy-scl.mon.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260721",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.reffsclwtop.tavg-u-hxy-scl.mon.glb",
@@ -2621,8 +2620,8 @@
                 "uid": "bab52196-e5dd-11e5-8482-ac72891c3257"
             },
             "atmos.rlds.tavg-u-hxy-u.1hr.glb": {
-                "aggregate_status": "unexamined",
-                "version": "v20260721",
+                "aggregate_status": "approved",
+                "version": "v20261029",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.rlds.tavg-u-hxy-u.1hr.glb",
                 "realm": "atmos",
@@ -2681,7 +2680,7 @@
                 "uid": "bab52da8-e5dd-11e5-8482-ac72891c3257"
             },
             "atmos.rlds.tpt-u-hxy-u.3hr.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260721",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.rlds.tpt-u-hxy-u.3hr.glb",
@@ -2801,8 +2800,8 @@
                 "uid": "bab571f0-e5dd-11e5-8482-ac72891c3257"
             },
             "atmos.rlus.tavg-u-hxy-u.1hr.glb": {
-                "aggregate_status": "unexamined",
-                "version": "v20260721",
+                "aggregate_status": "approved",
+                "version": "v20261029",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.rlus.tavg-u-hxy-u.1hr.glb",
                 "realm": "atmos",
@@ -3042,7 +3041,7 @@
             },
             "atmos.rsds.tavg-u-hxy-u.1hr.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261029",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.rsds.tavg-u-hxy-u.1hr.glb",
                 "realm": "atmos",
@@ -3162,7 +3161,7 @@
             },
             "atmos.rsdsdiff.tavg-u-hxy-u.1hr.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261029",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.rsdsdiff.tavg-u-hxy-u.1hr.glb",
                 "realm": "atmos",
@@ -3282,7 +3281,7 @@
             },
             "atmos.rsus.tavg-u-hxy-u.1hr.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261029",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.rsus.tavg-u-hxy-u.1hr.glb",
                 "realm": "atmos",
@@ -3509,7 +3508,7 @@
                 "uid": "8b8b3896-4a5b-11e6-9cd2-ac72891c3257"
             },
             "atmos.scldncl.tavg-u-hxy-scl.mon.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260721",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.scldncl.tavg-u-hxy-scl.mon.glb",
@@ -3522,7 +3521,7 @@
             },
             "atmos.sfcWind.tavg-h10m-hxy-u.1hr.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261029",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.sfcWind.tavg-h10m-hxy-u.1hr.glb",
                 "realm": "atmos",
@@ -3594,7 +3593,7 @@
             },
             "atmos.sfcWind.tmaxavg-h10m-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260827",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.sfcWind.tmaxavg-h10m-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -3654,7 +3653,7 @@
             },
             "atmos.ta.tavg-al-hxy-u.day.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.ta.tavg-al-hxy-u.day.glb",
                 "realm": "atmos",
@@ -3666,7 +3665,7 @@
             },
             "atmos.ta.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.ta.tavg-al-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -3726,7 +3725,7 @@
             },
             "atmos.ta.tpt-al-hxy-u.6hr.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.ta.tpt-al-hxy-u.6hr.glb",
                 "realm": "atmos",
@@ -3774,7 +3773,7 @@
             },
             "atmos.tas.tavg-h2m-hxy-u.1hr.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261029",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.tas.tavg-h2m-hxy-u.1hr.glb",
                 "realm": "atmos",
@@ -3834,7 +3833,7 @@
             },
             "atmos.tas.tmaxavg-h2m-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260827",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.tas.tmaxavg-h2m-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -3858,7 +3857,7 @@
             },
             "atmos.tas.tminavg-h2m-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260827",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.tas.tminavg-h2m-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -3954,7 +3953,7 @@
             },
             "atmos.tntr.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.tntr.tavg-al-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -3966,7 +3965,7 @@
             },
             "atmos.tntrl.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.tntrl.tavg-al-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -3989,8 +3988,8 @@
                 "uid": "11ecb9cc-c14f-11e6-bb78-ac72891c3257"
             },
             "atmos.tntrlcs.tavg-al-hxy-u.mon.glb": {
-                "aggregate_status": "under investigation",
-                "version": "v20190429",
+                "aggregate_status": "approved",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.tntrlcs.tavg-al-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -4001,7 +4000,7 @@
                 "uid": "8b89b296-4a5b-11e6-9cd2-ac72891c3257"
             },
             "atmos.tntrlcs.tavg-p39-hy-air.mon.glb": {
-                "aggregate_status": "under investigation",
+                "aggregate_status": "approved",
                 "version": "v20190429",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.tntrlcs.tavg-p39-hy-air.mon.glb",
@@ -4014,7 +4013,7 @@
             },
             "atmos.tntrs.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.tntrs.tavg-al-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -4038,7 +4037,7 @@
             },
             "atmos.tntrscs.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.tntrscs.tavg-al-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -4062,7 +4061,7 @@
             },
             "atmos.ts.tavg-u-hxy-u.1hr.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261029",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.ts.tavg-u-hxy-u.1hr.glb",
                 "realm": "atmos",
@@ -4134,7 +4133,7 @@
             },
             "atmos.ua.tavg-al-hxy-u.day.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.ua.tavg-al-hxy-u.day.glb",
                 "realm": "atmos",
@@ -4146,7 +4145,7 @@
             },
             "atmos.ua.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.ua.tavg-al-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -4230,7 +4229,7 @@
             },
             "atmos.ua.tpt-al-hxy-u.6hr.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.ua.tpt-al-hxy-u.6hr.glb",
                 "realm": "atmos",
@@ -4242,7 +4241,7 @@
             },
             "atmos.ua.tpt-h100m-hxy-u.1hr.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261029",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.ua.tpt-h100m-hxy-u.1hr.glb",
                 "realm": "atmos",
@@ -4325,8 +4324,8 @@
                 "uid": "babb67c2-e5dd-11e5-8482-ac72891c3257"
             },
             "atmos.uas.tpt-h10m-hxy-u.1hr.glb": {
-                "aggregate_status": "unexamined",
-                "version": "v20260721",
+                "aggregate_status": "approved",
+                "version": "v20261029",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.uas.tpt-h10m-hxy-u.1hr.glb",
                 "realm": "atmos",
@@ -4434,7 +4433,7 @@
             },
             "atmos.va.tavg-al-hxy-u.day.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.va.tavg-al-hxy-u.day.glb",
                 "realm": "atmos",
@@ -4446,7 +4445,7 @@
             },
             "atmos.va.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.va.tavg-al-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -4518,7 +4517,7 @@
             },
             "atmos.va.tpt-al-hxy-u.6hr.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.va.tpt-al-hxy-u.6hr.glb",
                 "realm": "atmos",
@@ -4530,7 +4529,7 @@
             },
             "atmos.va.tpt-h100m-hxy-u.1hr.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261029",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.va.tpt-h100m-hxy-u.1hr.glb",
                 "realm": "atmos",
@@ -4613,8 +4612,8 @@
                 "uid": "babbcd34-e5dd-11e5-8482-ac72891c3257"
             },
             "atmos.vas.tpt-h10m-hxy-u.1hr.glb": {
-                "aggregate_status": "unexamined",
-                "version": "v20260721",
+                "aggregate_status": "approved",
+                "version": "v20261029",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.vas.tpt-h10m-hxy-u.1hr.glb",
                 "realm": "atmos",
@@ -4698,7 +4697,7 @@
             },
             "atmos.wap.tavg-al-hxy-u.day.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.wap.tavg-al-hxy-u.day.glb",
                 "realm": "atmos",
@@ -4818,7 +4817,7 @@
             },
             "atmos.zg.tavg-al-hxy-u.day.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.zg.tavg-al-hxy-u.day.glb",
                 "realm": "atmos",
@@ -4830,7 +4829,7 @@
             },
             "atmos.zg.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.zg.tavg-al-hxy-u.mon.glb",
                 "realm": "atmos",
@@ -4913,7 +4912,7 @@
                 "uid": "83bbfc43-7f07-11ef-9308-b1dd71e64bec"
             },
             "atmos.zg.tpt-925hPa-hxy-u.6hr.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260721",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.zg.tpt-925hPa-hxy-u.6hr.glb",
@@ -4925,8 +4924,8 @@
                 "uid": "83bbfc42-7f07-11ef-9308-b1dd71e64bec"
             },
             "atmos.zg.tpt-al-hxy-u.6hr.glb": {
-                "aggregate_status": "unexamined",
-                "version": "v20260721",
+                "aggregate_status": "approved",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmos.zg.tpt-al-hxy-u.6hr.glb",
                 "realm": "atmos",
@@ -4973,8 +4972,8 @@
                 "uid": "19be55a8-81b1-11e6-92de-ac72891c3257"
             },
             "atmosChem.dms.tavg-al-hxy-u.mon.glb": {
-                "aggregate_status": "unexamined",
-                "version": "v20190429",
+                "aggregate_status": "approved",
+                "version": "v20261118",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "atmosChem.dms.tavg-al-hxy-u.mon.glb",
                 "realm": "atmosChem",
@@ -5453,7 +5452,7 @@
                 "uid": "bab19ff8-e5dd-11e5-8482-ac72891c3257"
             },
             "land.mrsfl.tavg-sl-hxy-lnd.day.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260723",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "land.mrsfl.tavg-sl-hxy-lnd.day.glb",
@@ -5477,7 +5476,7 @@
                 "uid": "8b804774-4a5b-11e6-9cd2-ac72891c3257"
             },
             "land.mrsll.tavg-sl-hxy-lnd.day.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260723",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "land.mrsll.tavg-sl-hxy-lnd.day.glb",
@@ -6234,7 +6233,7 @@
             },
             "ocean.masso.tavg-u-hm-sea.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocean.masso.tavg-u-hm-sea.mon.glb",
                 "realm": "ocean",
@@ -6246,7 +6245,7 @@
             },
             "ocean.mfo.tavg-u-ht-sea.mon.glb": {
                 "aggregate_status": "rejected",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocean.mfo.tavg-u-ht-sea.mon.glb",
                 "realm": "ocean",
@@ -6318,7 +6317,7 @@
             },
             "ocean.msftbarot.tavg-u-hxy-sea.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocean.msftbarot.tavg-u-hxy-sea.mon.glb",
                 "realm": "ocean",
@@ -6438,7 +6437,7 @@
             },
             "ocean.so.tavg-ol-hm-sea.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocean.so.tavg-ol-hm-sea.mon.glb",
                 "realm": "ocean",
@@ -6486,7 +6485,7 @@
             },
             "ocean.sos.tavg-u-hm-sea.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocean.sos.tavg-u-hm-sea.mon.glb",
                 "realm": "ocean",
@@ -6546,7 +6545,7 @@
             },
             "ocean.tauuo.tavg-u-hxy-sea.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocean.tauuo.tavg-u-hxy-sea.mon.glb",
                 "realm": "ocean",
@@ -6582,7 +6581,7 @@
             },
             "ocean.thetao.tavg-ol-hm-sea.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocean.thetao.tavg-ol-hm-sea.mon.glb",
                 "realm": "ocean",
@@ -6630,7 +6629,7 @@
             },
             "ocean.tos.tavg-u-hm-sea.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocean.tos.tavg-u-hm-sea.mon.glb",
                 "realm": "ocean",
@@ -6702,7 +6701,7 @@
             },
             "ocean.umo.tavg-ol-hxy-sea.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocean.umo.tavg-ol-hxy-sea.mon.glb",
                 "realm": "ocean",
@@ -6714,7 +6713,7 @@
             },
             "ocean.uo.tavg-ol-hxy-sea.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocean.uo.tavg-ol-hxy-sea.mon.glb",
                 "realm": "ocean",
@@ -6762,7 +6761,7 @@
             },
             "ocean.volo.tavg-u-hm-sea.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocean.volo.tavg-u-hm-sea.mon.glb",
                 "realm": "ocean",
@@ -6785,8 +6784,8 @@
                 "uid": "baa65a76-e5dd-11e5-8482-ac72891c3257"
             },
             "ocean.vsfsit.tavg-u-hxy-sea.mon.glb": {
-                "aggregate_status": "rejected",
-                "version": "v20190429",
+                "aggregate_status": "unexamined",
+                "version": "v20260804",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocean.vsfsit.tavg-u-hxy-sea.mon.glb",
                 "realm": "ocean",
@@ -6882,7 +6881,7 @@
             },
             "ocean.zostoga.tavg-u-hm-sea.mon.glb": {
                 "aggregate_status": "rejected",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocean.zostoga.tavg-u-hm-sea.mon.glb",
                 "realm": "ocean",
@@ -6978,7 +6977,7 @@
             },
             "ocnBgchem.dpco2.tavg-u-hxy-sea.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocnBgchem.dpco2.tavg-u-hxy-sea.mon.glb",
                 "realm": "ocnBgchem",
@@ -6990,7 +6989,7 @@
             },
             "ocnBgchem.epn.tavg-d100m-hxy-sea.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocnBgchem.epn.tavg-d100m-hxy-sea.mon.glb",
                 "realm": "ocnBgchem",
@@ -7014,7 +7013,7 @@
             },
             "ocnBgchem.expcalc.tavg-d100m-hxy-sea.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocnBgchem.expcalc.tavg-d100m-hxy-sea.mon.glb",
                 "realm": "ocnBgchem",
@@ -7026,7 +7025,7 @@
             },
             "ocnBgchem.fg14co2abio.tavg-u-hxy-sea.mon.glb": {
                 "aggregate_status": "rejected",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocnBgchem.fg14co2abio.tavg-u-hxy-sea.mon.glb",
                 "realm": "ocnBgchem",
@@ -7038,7 +7037,7 @@
             },
             "ocnBgchem.fgco2.tavg-u-hxy-sea.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocnBgchem.fgco2.tavg-u-hxy-sea.mon.glb",
                 "realm": "ocnBgchem",
@@ -7062,7 +7061,7 @@
             },
             "ocnBgchem.intpn2.tavg-u-hxy-sea.mon.30S-90S": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocnBgchem.intpn2.tavg-u-hxy-sea.mon.30S-90S",
                 "realm": "ocnBgchem",
@@ -7086,7 +7085,7 @@
             },
             "ocnBgchem.intpp.tavg-u-hxy-sea.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocnBgchem.intpp.tavg-u-hxy-sea.mon.glb",
                 "realm": "ocnBgchem",
@@ -7098,7 +7097,7 @@
             },
             "ocnBgchem.limfemisc.tavg-u-hxy-sea.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocnBgchem.limfemisc.tavg-u-hxy-sea.mon.glb",
                 "realm": "ocnBgchem",
@@ -7110,7 +7109,7 @@
             },
             "ocnBgchem.limirrmisc.tavg-u-hxy-sea.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocnBgchem.limirrmisc.tavg-u-hxy-sea.mon.glb",
                 "realm": "ocnBgchem",
@@ -7122,7 +7121,7 @@
             },
             "ocnBgchem.limnmisc.tavg-u-hxy-sea.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocnBgchem.limnmisc.tavg-u-hxy-sea.mon.glb",
                 "realm": "ocnBgchem",
@@ -7182,7 +7181,7 @@
             },
             "ocnBgchem.o2sat.tavg-ol-hxy-sea.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocnBgchem.o2sat.tavg-ol-hxy-sea.mon.glb",
                 "realm": "ocnBgchem",
@@ -7194,7 +7193,7 @@
             },
             "ocnBgchem.ph.tavg-ol-hxy-sea.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocnBgchem.ph.tavg-ol-hxy-sea.mon.glb",
                 "realm": "ocnBgchem",
@@ -7206,7 +7205,7 @@
             },
             "ocnBgchem.ph.tavg-ols-hxy-sea.mon.30S-90S": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocnBgchem.ph.tavg-ols-hxy-sea.mon.30S-90S",
                 "realm": "ocnBgchem",
@@ -7242,7 +7241,7 @@
             },
             "ocnBgchem.spco2.tavg-u-hxy-sea.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "ocnBgchem.spco2.tavg-u-hxy-sea.mon.glb",
                 "realm": "ocnBgchem",
@@ -7482,7 +7481,7 @@
             },
             "seaIce.siu.tavg-u-hxy-si.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20190429",
+                "version": "v20260813",
                 "source_id": "CanESM5-1",
                 "cmip7_compound_name": "seaIce.siu.tavg-u-hxy-si.mon.glb",
                 "realm": "seaIce",
@@ -7628,7 +7627,7 @@
             },
             "aerosol.ccldncl.tavg-u-hxy-ccl.day.glb": {
                 "aggregate_status": "approved",
-                "version": "",
+                "version": "v20260629",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "aerosol.ccldncl.tavg-u-hxy-ccl.day.glb",
                 "realm": "aerosol",
@@ -7747,7 +7746,7 @@
                 "uid": "19be87bc-81b1-11e6-92de-ac72891c3257"
             },
             "aerosol.emidms.tavg-u-hxy-u.mon.glb": {
-                "aggregate_status": "under investigation",
+                "aggregate_status": "rejected",
                 "version": "v20260629",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "aerosol.emidms.tavg-u-hxy-u.mon.glb",
@@ -7892,7 +7891,7 @@
             },
             "aerosol.od550csaer.tavg-u-hxy-u.mon.glb": {
                 "aggregate_status": "rejected",
-                "version": "",
+                "version": "v20260629",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "aerosol.od550csaer.tavg-u-hxy-u.mon.glb",
                 "realm": "aerosol",
@@ -7937,6 +7936,54 @@
                 "frequency": "mon",
                 "region": "glb",
                 "uid": "19bef6d4-81b1-11e6-92de-ac72891c3257"
+            },
+            "aerosol.rlutaf.tavg-u-hxy-u.mon.glb": {
+                "aggregate_status": "unexamined",
+                "version": "v20261125",
+                "source_id": "CanESM6-0-MR",
+                "cmip7_compound_name": "aerosol.rlutaf.tavg-u-hxy-u.mon.glb",
+                "realm": "aerosol",
+                "variable_id": "rlutaf",
+                "branding_suffix": "tavg-u-hxy-u",
+                "frequency": "mon",
+                "region": "glb",
+                "uid": "8feba756-267c-11e7-8933-ac72891c3257"
+            },
+            "aerosol.rlutcsaf.tavg-u-hxy-u.mon.glb": {
+                "aggregate_status": "unexamined",
+                "version": "v20261125",
+                "source_id": "CanESM6-0-MR",
+                "cmip7_compound_name": "aerosol.rlutcsaf.tavg-u-hxy-u.mon.glb",
+                "realm": "aerosol",
+                "variable_id": "rlutcsaf",
+                "branding_suffix": "tavg-u-hxy-u",
+                "frequency": "mon",
+                "region": "glb",
+                "uid": "8febbae8-267c-11e7-8933-ac72891c3257"
+            },
+            "aerosol.rsutaf.tavg-u-hxy-u.mon.glb": {
+                "aggregate_status": "unexamined",
+                "version": "v20261125",
+                "source_id": "CanESM6-0-MR",
+                "cmip7_compound_name": "aerosol.rsutaf.tavg-u-hxy-u.mon.glb",
+                "realm": "aerosol",
+                "variable_id": "rsutaf",
+                "branding_suffix": "tavg-u-hxy-u",
+                "frequency": "mon",
+                "region": "glb",
+                "uid": "8feb097c-267c-11e7-8933-ac72891c3257"
+            },
+            "aerosol.rsutcsaf.tavg-u-hxy-u.mon.glb": {
+                "aggregate_status": "unexamined",
+                "version": "v20261125",
+                "source_id": "CanESM6-0-MR",
+                "cmip7_compound_name": "aerosol.rsutcsaf.tavg-u-hxy-u.mon.glb",
+                "realm": "aerosol",
+                "variable_id": "rsutcsaf",
+                "branding_suffix": "tavg-u-hxy-u",
+                "frequency": "mon",
+                "region": "glb",
+                "uid": "8feac232-267c-11e7-8933-ac72891c3257"
             },
             "aerosol.so2.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
@@ -8383,7 +8430,7 @@
                 "uid": "baaad7e0-e5dd-11e5-8482-ac72891c3257"
             },
             "atmos.clt.tpt-u-hxy-u.3hr.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260824",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.clt.tpt-u-hxy-u.3hr.glb",
@@ -8478,8 +8525,44 @@
                 "region": "glb",
                 "uid": "e0ab40e8-4b7f-11e7-903f-5404a60d96b5"
             },
-            "atmos.dmc.tavg-alh-hxy-u.mon.glb": {
+            "atmos.co2.tavg-al-hxy-u.mon.glb": {
                 "aggregate_status": "unexamined",
+                "version": "v20260629",
+                "source_id": "CanESM6-0-MR",
+                "cmip7_compound_name": "atmos.co2.tavg-al-hxy-u.mon.glb",
+                "realm": "atmos",
+                "variable_id": "co2",
+                "branding_suffix": "tavg-al-hxy-u",
+                "frequency": "mon",
+                "region": "glb",
+                "uid": "19beb80e-81b1-11e6-92de-ac72891c3257"
+            },
+            "atmos.co2.tavg-p19-hxy-air.mon.glb": {
+                "aggregate_status": "unexamined",
+                "version": "v20260629",
+                "source_id": "CanESM6-0-MR",
+                "cmip7_compound_name": "atmos.co2.tavg-p19-hxy-air.mon.glb",
+                "realm": "atmos",
+                "variable_id": "co2",
+                "branding_suffix": "tavg-p19-hxy-air",
+                "frequency": "mon",
+                "region": "glb",
+                "uid": "baab23da-e5dd-11e5-8482-ac72891c3257"
+            },
+            "atmos.co2mass.tavg-u-hm-u.mon.glb": {
+                "aggregate_status": "unexamined",
+                "version": "v20260629",
+                "source_id": "CanESM6-0-MR",
+                "cmip7_compound_name": "atmos.co2mass.tavg-u-hm-u.mon.glb",
+                "realm": "atmos",
+                "variable_id": "co2mass",
+                "branding_suffix": "tavg-u-hm-u",
+                "frequency": "mon",
+                "region": "glb",
+                "uid": "baab2d9e-e5dd-11e5-8482-ac72891c3257"
+            },
+            "atmos.dmc.tavg-alh-hxy-u.mon.glb": {
+                "aggregate_status": "approved",
                 "version": "v20260629",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.dmc.tavg-alh-hxy-u.mon.glb",
@@ -8575,7 +8658,7 @@
                 "uid": "baad45c0-e5dd-11e5-8482-ac72891c3257"
             },
             "atmos.evu.tavg-al-hxy-u.mon.glb": {
-                "aggregate_status": "under investigation",
+                "aggregate_status": "approved",
                 "version": "v20260629",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.evu.tavg-al-hxy-u.mon.glb",
@@ -8588,7 +8671,7 @@
             },
             "atmos.hfls.tavg-u-hxy-u.1hr.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260819",
+                "version": "v20261123",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.hfls.tavg-u-hxy-u.1hr.glb",
                 "realm": "atmos",
@@ -8636,7 +8719,7 @@
             },
             "atmos.hfss.tavg-u-hxy-u.1hr.glb": {
                 "aggregate_status": "under investigation",
-                "version": "v20260819",
+                "version": "v20261123",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.hfss.tavg-u-hxy-u.1hr.glb",
                 "realm": "atmos",
@@ -8791,7 +8874,7 @@
                 "uid": "83bbfbc7-7f07-11ef-9308-b1dd71e64bec"
             },
             "atmos.hurs.tavg-h2m-hxy-u.6hr.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260824",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.hurs.tavg-h2m-hxy-u.6hr.glb",
@@ -8935,8 +9018,8 @@
                 "uid": "71174f52-faa7-11e6-bfb7-ac72891c3257"
             },
             "atmos.huss.tavg-h2m-hxy-u.6hr.glb": {
-                "aggregate_status": "under investigation",
-                "version": "v20260629",
+                "aggregate_status": "approved",
+                "version": "v20260925",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.huss.tavg-h2m-hxy-u.6hr.glb",
                 "realm": "atmos",
@@ -9019,7 +9102,7 @@
                 "uid": "6f691104-9acb-11e6-b7ee-ac72891c3257"
             },
             "atmos.intuaw.tavg-u-hxy-u.day.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260824",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.intuaw.tavg-u-hxy-u.day.glb",
@@ -9031,7 +9114,7 @@
                 "uid": "80ab7414-a698-11ef-914a-613c0433d878"
             },
             "atmos.intuaw.tavg-u-hxy-u.mon.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260824",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.intuaw.tavg-u-hxy-u.mon.glb",
@@ -9079,7 +9162,7 @@
                 "uid": "6f6916a4-9acb-11e6-b7ee-ac72891c3257"
             },
             "atmos.intvaw.tavg-u-hxy-u.day.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260824",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.intvaw.tavg-u-hxy-u.day.glb",
@@ -9091,7 +9174,7 @@
                 "uid": "80ab7415-a698-11ef-914a-613c0433d878"
             },
             "atmos.intvaw.tavg-u-hxy-u.mon.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260824",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.intvaw.tavg-u-hxy-u.mon.glb",
@@ -9235,7 +9318,7 @@
                 "uid": "bab125a0-e5dd-11e5-8482-ac72891c3257"
             },
             "atmos.noaahi2m.tmax-h2m-hxy-u.day.glb": {
-                "aggregate_status": "under investigation",
+                "aggregate_status": "rejected",
                 "version": "v20260629",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.noaahi2m.tmax-h2m-hxy-u.day.glb",
@@ -9247,7 +9330,7 @@
                 "uid": "83bbfbd4-7f07-11ef-9308-b1dd71e64bec"
             },
             "atmos.pr.tavg-u-hxy-u.1hr.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260824",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.pr.tavg-u-hxy-u.1hr.glb",
@@ -9319,7 +9402,7 @@
                 "uid": "e0ab4ae8-4b7f-11e7-903f-5404a60d96b5"
             },
             "atmos.pr.tpt-u-hxy-u.6hr.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260629",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.pr.tpt-u-hxy-u.6hr.glb",
@@ -9391,7 +9474,7 @@
                 "uid": "bab42912-e5dd-11e5-8482-ac72891c3257"
             },
             "atmos.prsn.tavg-u-hxy-u.6hr.glb": {
-                "aggregate_status": "under investigation",
+                "aggregate_status": "approved",
                 "version": "v20260629",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.prsn.tavg-u-hxy-u.6hr.glb",
@@ -9475,7 +9558,7 @@
                 "uid": "e0ab5254-4b7f-11e7-903f-5404a60d96b5"
             },
             "atmos.prw.tpt-u-hxy-u.6hr.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260824",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.prw.tpt-u-hxy-u.6hr.glb",
@@ -9547,7 +9630,7 @@
                 "uid": "8b97f4be-4a5b-11e6-9cd2-ac72891c3257"
             },
             "atmos.psl.tavg-u-hxy-u.6hr.glb": {
-                "aggregate_status": "under investigation",
+                "aggregate_status": "unexamined",
                 "version": "v20260911",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.psl.tavg-u-hxy-u.6hr.glb",
@@ -9583,7 +9666,7 @@
                 "uid": "bab48ce0-e5dd-11e5-8482-ac72891c3257"
             },
             "atmos.psl.tpt-u-hxy-u.1hr.glb": {
-                "aggregate_status": "under investigation",
+                "aggregate_status": "approved",
                 "version": "v20260911",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.psl.tpt-u-hxy-u.1hr.glb",
@@ -9620,7 +9703,7 @@
             },
             "atmos.reffclis.tavg-al-hxy-scl.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "",
+                "version": "v20260629",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.reffclis.tavg-al-hxy-scl.mon.glb",
                 "realm": "atmos",
@@ -9632,7 +9715,7 @@
             },
             "atmos.reffclws.tavg-al-hxy-scl.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "",
+                "version": "v20260629",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.reffclws.tavg-al-hxy-scl.mon.glb",
                 "realm": "atmos",
@@ -9655,7 +9738,7 @@
                 "uid": "8b8b2a5e-4a5b-11e6-9cd2-ac72891c3257"
             },
             "atmos.reffsclwtop.tavg-u-hxy-scl.mon.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260824",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.reffsclwtop.tavg-u-hxy-scl.mon.glb",
@@ -9667,7 +9750,7 @@
                 "uid": "83bbfb9b-7f07-11ef-9308-b1dd71e64bec"
             },
             "atmos.rlds.tavg-u-hxy-u.1hr.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260824",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.rlds.tavg-u-hxy-u.1hr.glb",
@@ -9799,7 +9882,7 @@
                 "uid": "8b922368-4a5b-11e6-9cd2-ac72891c3257"
             },
             "atmos.rlus.tavg-u-hxy-u.1hr.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260824",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.rlus.tavg-u-hxy-u.1hr.glb",
@@ -9918,6 +10001,18 @@
                 "region": "glb",
                 "uid": "e0ab5bfa-4b7f-11e7-903f-5404a60d96b5"
             },
+            "atmos.rlut4co2.tavg-u-hxy-u.mon.glb": {
+                "aggregate_status": "unexamined",
+                "version": "v20261125",
+                "source_id": "CanESM6-0-MR",
+                "cmip7_compound_name": "atmos.rlut4co2.tavg-u-hxy-u.mon.glb",
+                "realm": "atmos",
+                "variable_id": "rlut4co2",
+                "branding_suffix": "tavg-u-hxy-u",
+                "frequency": "mon",
+                "region": "glb",
+                "uid": "bab59a22-e5dd-11e5-8482-ac72891c3257"
+            },
             "atmos.rlutcs.tavg-u-hxy-u.3hr.glb": {
                 "aggregate_status": "approved",
                 "version": "v20260819",
@@ -9965,6 +10060,18 @@
                 "frequency": "3hr",
                 "region": "glb",
                 "uid": "e0ab5e66-4b7f-11e7-903f-5404a60d96b5"
+            },
+            "atmos.rlutcs4co2.tavg-u-hxy-u.mon.glb": {
+                "aggregate_status": "unexamined",
+                "version": "v20261125",
+                "source_id": "CanESM6-0-MR",
+                "cmip7_compound_name": "atmos.rlutcs4co2.tavg-u-hxy-u.mon.glb",
+                "realm": "atmos",
+                "variable_id": "rlutcs4co2",
+                "branding_suffix": "tavg-u-hxy-u",
+                "frequency": "mon",
+                "region": "glb",
+                "uid": "bab5b822-e5dd-11e5-8482-ac72891c3257"
             },
             "atmos.rsds.tavg-u-hxy-u.1hr.glb": {
                 "aggregate_status": "approved",
@@ -10278,8 +10385,20 @@
                 "region": "glb",
                 "uid": "e0ab6a5a-4b7f-11e7-903f-5404a60d96b5"
             },
-            "atmos.rsutcs.tavg-u-hxy-u.3hr.glb": {
+            "atmos.rsut4co2.tavg-u-hxy-u.mon.glb": {
                 "aggregate_status": "unexamined",
+                "version": "v20261125",
+                "source_id": "CanESM6-0-MR",
+                "cmip7_compound_name": "atmos.rsut4co2.tavg-u-hxy-u.mon.glb",
+                "realm": "atmos",
+                "variable_id": "rsut4co2",
+                "branding_suffix": "tavg-u-hxy-u",
+                "frequency": "mon",
+                "region": "glb",
+                "uid": "bab68158-e5dd-11e5-8482-ac72891c3257"
+            },
+            "atmos.rsutcs.tavg-u-hxy-u.3hr.glb": {
+                "aggregate_status": "approved",
                 "version": "v20260819",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.rsutcs.tavg-u-hxy-u.3hr.glb",
@@ -10326,6 +10445,18 @@
                 "region": "glb",
                 "uid": "e0ab6cc6-4b7f-11e7-903f-5404a60d96b5"
             },
+            "atmos.rsutcs4co2.tavg-u-hxy-u.mon.glb": {
+                "aggregate_status": "unexamined",
+                "version": "v20261125",
+                "source_id": "CanESM6-0-MR",
+                "cmip7_compound_name": "atmos.rsutcs4co2.tavg-u-hxy-u.mon.glb",
+                "realm": "atmos",
+                "variable_id": "rsutcs4co2",
+                "branding_suffix": "tavg-u-hxy-u",
+                "frequency": "mon",
+                "region": "glb",
+                "uid": "bab699c2-e5dd-11e5-8482-ac72891c3257"
+            },
             "atmos.rtmt.tavg-u-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
                 "version": "v20260629",
@@ -10363,7 +10494,7 @@
                 "uid": "8b8b3896-4a5b-11e6-9cd2-ac72891c3257"
             },
             "atmos.scldncl.tavg-u-hxy-scl.mon.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260824",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.scldncl.tavg-u-hxy-scl.mon.glb",
@@ -10375,7 +10506,7 @@
                 "uid": "83bbfb9a-7f07-11ef-9308-b1dd71e64bec"
             },
             "atmos.sfcWind.tavg-h10m-hxy-u.1hr.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260824",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.sfcWind.tavg-h10m-hxy-u.1hr.glb",
@@ -10387,7 +10518,7 @@
                 "uid": "83bbfbc0-7f07-11ef-9308-b1dd71e64bec"
             },
             "atmos.sfcWind.tavg-h10m-hxy-u.3hr.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260824",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.sfcWind.tavg-h10m-hxy-u.3hr.glb",
@@ -10399,7 +10530,7 @@
                 "uid": "7b1a2838-a220-11e6-a33f-ac72891c3257"
             },
             "atmos.sfcWind.tavg-h10m-hxy-u.6hr.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260824",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.sfcWind.tavg-h10m-hxy-u.6hr.glb",
@@ -10435,7 +10566,7 @@
                 "uid": "bab6f494-e5dd-11e5-8482-ac72891c3257"
             },
             "atmos.sfcWind.tmax-h10m-hxy-u.day.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260824",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.sfcWind.tmax-h10m-hxy-u.day.glb",
@@ -10447,7 +10578,7 @@
                 "uid": "bab709de-e5dd-11e5-8482-ac72891c3257"
             },
             "atmos.sfcWind.tmaxavg-h10m-hxy-u.mon.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260827",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.sfcWind.tmaxavg-h10m-hxy-u.mon.glb",
@@ -10927,7 +11058,7 @@
                 "uid": "7b309c62-a220-11e6-a33f-ac72891c3257"
             },
             "atmos.ts.tpt-u-hxy-u.6hr.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260629",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.ts.tpt-u-hxy-u.6hr.glb",
@@ -10964,7 +11095,7 @@
             },
             "atmos.ua.tavg-h100m-hxy-u.3hr.glb": {
                 "aggregate_status": "unexamined",
-                "version": "v20260819",
+                "version": "v20261123",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.ua.tavg-h100m-hxy-u.3hr.glb",
                 "realm": "atmos",
@@ -10975,7 +11106,7 @@
                 "uid": "83bbfc82-7f07-11ef-9308-b1dd71e64bec"
             },
             "atmos.ua.tavg-p19-hxy-air.day.glb": {
-                "aggregate_status": "under investigation",
+                "aggregate_status": "approved",
                 "version": "v20260629",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.ua.tavg-p19-hxy-air.day.glb",
@@ -11048,7 +11179,7 @@
             },
             "atmos.ua.tpt-h100m-hxy-u.1hr.glb": {
                 "aggregate_status": "unexamined",
-                "version": "v20260819",
+                "version": "v20261123",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.ua.tpt-h100m-hxy-u.1hr.glb",
                 "realm": "atmos",
@@ -11155,7 +11286,7 @@
                 "uid": "babb5db8-e5dd-11e5-8482-ac72891c3257"
             },
             "atmos.uas.tpt-h10m-hxy-u.6hr.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260629",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.uas.tpt-h10m-hxy-u.6hr.glb",
@@ -11215,7 +11346,7 @@
                 "uid": "8b97fe6e-4a5b-11e6-9cd2-ac72891c3257"
             },
             "atmos.va.tavg-al-hxy-u.day.glb": {
-                "aggregate_status": "under investigation",
+                "aggregate_status": "approved",
                 "version": "v20260629",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.va.tavg-al-hxy-u.day.glb",
@@ -11227,7 +11358,7 @@
                 "uid": "babbb42a-e5dd-11e5-8482-ac72891c3257"
             },
             "atmos.va.tavg-al-hxy-u.mon.glb": {
-                "aggregate_status": "under investigation",
+                "aggregate_status": "approved",
                 "version": "v20260629",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.va.tavg-al-hxy-u.mon.glb",
@@ -11240,7 +11371,7 @@
             },
             "atmos.va.tavg-h100m-hxy-u.3hr.glb": {
                 "aggregate_status": "unexamined",
-                "version": "v20260819",
+                "version": "v20261123",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.va.tavg-h100m-hxy-u.3hr.glb",
                 "realm": "atmos",
@@ -11287,7 +11418,7 @@
                 "uid": "fda662f6-96ec-11e6-b81e-c9e268aff03a"
             },
             "atmos.va.tpt-200hPa-hxy-u.6hr.glb": {
-                "aggregate_status": "under investigation",
+                "aggregate_status": "approved",
                 "version": "v20260629",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.va.tpt-200hPa-hxy-u.6hr.glb",
@@ -11299,7 +11430,7 @@
                 "uid": "83bbfc48-7f07-11ef-9308-b1dd71e64bec"
             },
             "atmos.va.tpt-al-hxy-u.6hr.glb": {
-                "aggregate_status": "under investigation",
+                "aggregate_status": "approved",
                 "version": "v20260629",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.va.tpt-al-hxy-u.6hr.glb",
@@ -11312,7 +11443,7 @@
             },
             "atmos.va.tpt-h100m-hxy-u.1hr.glb": {
                 "aggregate_status": "unexamined",
-                "version": "v20260819",
+                "version": "v20261123",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.va.tpt-h100m-hxy-u.1hr.glb",
                 "realm": "atmos",
@@ -11419,7 +11550,7 @@
                 "uid": "babbdec8-e5dd-11e5-8482-ac72891c3257"
             },
             "atmos.vas.tpt-h10m-hxy-u.6hr.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260629",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.vas.tpt-h10m-hxy-u.6hr.glb",
@@ -11683,7 +11814,7 @@
                 "uid": "83bbfc42-7f07-11ef-9308-b1dd71e64bec"
             },
             "atmos.zg.tpt-al-hxy-u.6hr.glb": {
-                "aggregate_status": "unexamined",
+                "aggregate_status": "approved",
                 "version": "v20260824",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "atmos.zg.tpt-al-hxy-u.6hr.glb",
@@ -11744,7 +11875,7 @@
             },
             "land.baresoilFrac.tavg-u-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.baresoilFrac.tavg-u-hxy-u.mon.glb",
                 "realm": "land",
@@ -11756,7 +11887,7 @@
             },
             "land.burntFractionAll.tavg-u-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.burntFractionAll.tavg-u-hxy-u.mon.glb",
                 "realm": "land",
@@ -11768,7 +11899,7 @@
             },
             "land.c3PftFrac.tavg-u-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.c3PftFrac.tavg-u-hxy-u.mon.glb",
                 "realm": "land",
@@ -11780,7 +11911,7 @@
             },
             "land.c4PftFrac.tavg-u-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.c4PftFrac.tavg-u-hxy-u.mon.glb",
                 "realm": "land",
@@ -11792,7 +11923,7 @@
             },
             "land.cLand.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.cLand.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -11804,7 +11935,7 @@
             },
             "land.cLeaf.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.cLeaf.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -11816,7 +11947,7 @@
             },
             "land.cLitter.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.cLitter.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -11828,7 +11959,7 @@
             },
             "land.cnc.tavg-u-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.cnc.tavg-u-hxy-u.mon.glb",
                 "realm": "land",
@@ -11840,7 +11971,7 @@
             },
             "land.cProduct.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.cProduct.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -11852,7 +11983,7 @@
             },
             "land.cRoot.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.cRoot.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -11864,7 +11995,7 @@
             },
             "land.cropFrac.tavg-u-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.cropFrac.tavg-u-hxy-u.mon.glb",
                 "realm": "land",
@@ -11876,7 +12007,7 @@
             },
             "land.cropFracC3.tavg-u-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.cropFracC3.tavg-u-hxy-u.mon.glb",
                 "realm": "land",
@@ -11888,7 +12019,7 @@
             },
             "land.cropFracC4.tavg-u-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.cropFracC4.tavg-u-hxy-u.mon.glb",
                 "realm": "land",
@@ -11900,7 +12031,7 @@
             },
             "land.cSoil.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.cSoil.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -11912,7 +12043,7 @@
             },
             "land.cStem.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.cStem.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -11924,7 +12055,7 @@
             },
             "land.cVeg.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.cVeg.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -11936,7 +12067,7 @@
             },
             "land.cVeg.tavg-u-hxy-ng.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.cVeg.tavg-u-hxy-ng.mon.glb",
                 "realm": "land",
@@ -11948,7 +12079,7 @@
             },
             "land.cVeg.tavg-u-hxy-tree.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.cVeg.tavg-u-hxy-tree.mon.glb",
                 "realm": "land",
@@ -11960,7 +12091,7 @@
             },
             "land.depthsl.ti-u-hxy-u.fx.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.depthsl.ti-u-hxy-u.fx.glb",
                 "realm": "land",
@@ -11972,7 +12103,7 @@
             },
             "land.esn.tavg-u-hxy-lnd.day.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.esn.tavg-u-hxy-lnd.day.glb",
                 "realm": "land",
@@ -11984,7 +12115,7 @@
             },
             "land.evspsblpot.tavg-u-hxy-lnd.day.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.evspsblpot.tavg-u-hxy-lnd.day.glb",
                 "realm": "land",
@@ -11996,7 +12127,7 @@
             },
             "land.evspsblpot.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.evspsblpot.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12008,7 +12139,7 @@
             },
             "land.evspsblsoi.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.evspsblsoi.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12020,7 +12151,7 @@
             },
             "land.evspsblsoi.tavg-u-hxy-u.day.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.evspsblsoi.tavg-u-hxy-u.day.glb",
                 "realm": "land",
@@ -12032,7 +12163,7 @@
             },
             "land.evspsblveg.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.evspsblveg.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12044,7 +12175,7 @@
             },
             "land.evspsblveg.tavg-u-hxy-u.day.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.evspsblveg.tavg-u-hxy-u.day.glb",
                 "realm": "land",
@@ -12056,7 +12187,7 @@
             },
             "land.fAnthDisturb.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fAnthDisturb.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12068,7 +12199,7 @@
             },
             "land.fBNF.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fBNF.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12080,7 +12211,7 @@
             },
             "land.fDeforestToAtmos.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fDeforestToAtmos.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12092,7 +12223,7 @@
             },
             "land.fDeforestToProduct.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fDeforestToProduct.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12104,7 +12235,7 @@
             },
             "land.fFire.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fFire.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12116,7 +12247,7 @@
             },
             "land.fFireAll.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fFireAll.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12128,7 +12259,7 @@
             },
             "land.fLitterFire.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fLitterFire.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12140,7 +12271,7 @@
             },
             "land.fLitterSoil.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fLitterSoil.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12152,7 +12283,7 @@
             },
             "land.fLuc.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fLuc.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12164,7 +12295,7 @@
             },
             "land.fN2O.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fN2O.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12176,7 +12307,7 @@
             },
             "land.fNdep.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fNdep.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12188,7 +12319,7 @@
             },
             "land.fNfert.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fNfert.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12200,7 +12331,7 @@
             },
             "land.fNgas.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fNgas.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12212,7 +12343,7 @@
             },
             "land.fNgasFire.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fNgasFire.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12224,7 +12355,7 @@
             },
             "land.fNgasNonFire.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fNgasNonFire.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12236,7 +12367,7 @@
             },
             "land.fNleach.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fNleach.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12248,7 +12379,7 @@
             },
             "land.fNloss.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fNloss.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12260,7 +12391,7 @@
             },
             "land.fNnetmin.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fNnetmin.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12272,7 +12403,7 @@
             },
             "land.fNOx.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fNOx.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12284,7 +12415,7 @@
             },
             "land.fNup.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fNup.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12296,7 +12427,7 @@
             },
             "land.fNVegSoil.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fNVegSoil.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12308,7 +12439,7 @@
             },
             "land.fProductDecomp.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fProductDecomp.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12320,7 +12451,7 @@
             },
             "land.fVegFire.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fVegFire.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12332,7 +12463,7 @@
             },
             "land.fVegLitter.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fVegLitter.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12344,7 +12475,7 @@
             },
             "land.fVegLitterSenescence.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.fVegLitterSenescence.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12356,7 +12487,7 @@
             },
             "land.gpp.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.gpp.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12368,7 +12499,7 @@
             },
             "land.grassFrac.tavg-u-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.grassFrac.tavg-u-hxy-u.mon.glb",
                 "realm": "land",
@@ -12380,7 +12511,7 @@
             },
             "land.grassFracC3.tavg-u-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.grassFracC3.tavg-u-hxy-u.mon.glb",
                 "realm": "land",
@@ -12392,7 +12523,7 @@
             },
             "land.grassFracC4.tavg-u-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.grassFracC4.tavg-u-hxy-u.mon.glb",
                 "realm": "land",
@@ -12404,7 +12535,7 @@
             },
             "land.lai.tavg-u-hxy-lnd.day.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.lai.tavg-u-hxy-lnd.day.glb",
                 "realm": "land",
@@ -12416,7 +12547,7 @@
             },
             "land.lai.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.lai.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12428,7 +12559,7 @@
             },
             "land.mrro.tavg-u-hxy-lnd.3hr.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260819",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.mrro.tavg-u-hxy-lnd.3hr.glb",
                 "realm": "land",
@@ -12440,7 +12571,7 @@
             },
             "land.mrro.tavg-u-hxy-lnd.day.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.mrro.tavg-u-hxy-lnd.day.glb",
                 "realm": "land",
@@ -12452,7 +12583,7 @@
             },
             "land.mrro.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.mrro.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12464,7 +12595,7 @@
             },
             "land.mrrob.tavg-u-hxy-lnd.day.glb": {
                 "aggregate_status": "rejected",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.mrrob.tavg-u-hxy-lnd.day.glb",
                 "realm": "land",
@@ -12476,7 +12607,7 @@
             },
             "land.mrros.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.mrros.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12487,8 +12618,8 @@
                 "uid": "bab19ff8-e5dd-11e5-8482-ac72891c3257"
             },
             "land.mrsfl.tavg-sl-hxy-lnd.day.glb": {
-                "aggregate_status": "under investigation",
-                "version": "v20260629",
+                "aggregate_status": "approved",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.mrsfl.tavg-sl-hxy-lnd.day.glb",
                 "realm": "land",
@@ -12500,7 +12631,7 @@
             },
             "land.mrsfl.tavg-sl-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.mrsfl.tavg-sl-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12511,8 +12642,8 @@
                 "uid": "8b804774-4a5b-11e6-9cd2-ac72891c3257"
             },
             "land.mrsll.tavg-sl-hxy-lnd.day.glb": {
-                "aggregate_status": "under investigation",
-                "version": "v20260629",
+                "aggregate_status": "approved",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.mrsll.tavg-sl-hxy-lnd.day.glb",
                 "realm": "land",
@@ -12524,7 +12655,7 @@
             },
             "land.mrsll.tavg-sl-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.mrsll.tavg-sl-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12536,7 +12667,7 @@
             },
             "land.mrso.tavg-u-hxy-lnd.day.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.mrso.tavg-u-hxy-lnd.day.glb",
                 "realm": "land",
@@ -12548,7 +12679,7 @@
             },
             "land.mrso.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.mrso.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12560,7 +12691,7 @@
             },
             "land.mrsofc.ti-u-hxy-lnd.fx.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.mrsofc.ti-u-hxy-lnd.fx.glb",
                 "realm": "land",
@@ -12572,7 +12703,7 @@
             },
             "land.mrsol.tavg-d10cm-hxy-lnd.day.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.mrsol.tavg-d10cm-hxy-lnd.day.glb",
                 "realm": "land",
@@ -12584,7 +12715,7 @@
             },
             "land.mrsol.tavg-d10cm-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.mrsol.tavg-d10cm-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12596,7 +12727,7 @@
             },
             "land.mrsol.tavg-sl-hxy-lnd.day.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.mrsol.tavg-sl-hxy-lnd.day.glb",
                 "realm": "land",
@@ -12608,7 +12739,7 @@
             },
             "land.mrsol.tavg-sl-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.mrsol.tavg-sl-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12620,7 +12751,7 @@
             },
             "land.mrsol.tpt-d10cm-hxy-lnd.3hr.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260819",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.mrsol.tpt-d10cm-hxy-lnd.3hr.glb",
                 "realm": "land",
@@ -12632,7 +12763,7 @@
             },
             "land.nbp.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.nbp.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12644,7 +12775,7 @@
             },
             "land.nep.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.nep.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12656,7 +12787,7 @@
             },
             "land.nLand.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.nLand.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12668,7 +12799,7 @@
             },
             "land.nLeaf.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.nLeaf.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12680,7 +12811,7 @@
             },
             "land.nLitter.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.nLitter.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12691,8 +12822,8 @@
                 "uid": "6f6b0a36-9acb-11e6-b7ee-ac72891c3257"
             },
             "land.nMineral.tavg-u-hxy-lnd.mon.glb": {
-                "aggregate_status": "under investigation",
-                "version": "v20260629",
+                "aggregate_status": "approved",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.nMineral.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12703,8 +12834,8 @@
                 "uid": "8b80cb4a-4a5b-11e6-9cd2-ac72891c3257"
             },
             "land.nMineralNH4.tavg-u-hxy-lnd.mon.glb": {
-                "aggregate_status": "under investigation",
-                "version": "v20260629",
+                "aggregate_status": "approved",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.nMineralNH4.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12715,8 +12846,8 @@
                 "uid": "8b82154a-4a5b-11e6-9cd2-ac72891c3257"
             },
             "land.nMineralNO3.tavg-u-hxy-lnd.mon.glb": {
-                "aggregate_status": "under investigation",
-                "version": "v20260629",
+                "aggregate_status": "approved",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.nMineralNO3.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12728,7 +12859,7 @@
             },
             "land.npp.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.npp.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12740,7 +12871,7 @@
             },
             "land.nppLeaf.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.nppLeaf.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12752,7 +12883,7 @@
             },
             "land.nppRoot.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.nppRoot.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12764,7 +12895,7 @@
             },
             "land.nppStem.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.nppStem.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12776,7 +12907,7 @@
             },
             "land.nProduct.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.nProduct.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12788,7 +12919,7 @@
             },
             "land.nRoot.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.nRoot.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12800,7 +12931,7 @@
             },
             "land.nSoil.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.nSoil.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12812,7 +12943,7 @@
             },
             "land.nStem.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.nStem.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12824,7 +12955,7 @@
             },
             "land.nVeg.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.nVeg.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12848,7 +12979,7 @@
             },
             "land.prveg.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.prveg.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12860,7 +12991,7 @@
             },
             "land.ra.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "unexamined",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.ra.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12872,7 +13003,7 @@
             },
             "land.rh.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.rh.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12884,7 +13015,7 @@
             },
             "land.rhLitter.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.rhLitter.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12896,7 +13027,7 @@
             },
             "land.rhSoil.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.rhSoil.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12908,7 +13039,7 @@
             },
             "land.sftgif.ti-u-hxy-u.fx.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.sftgif.ti-u-hxy-u.fx.glb",
                 "realm": "land",
@@ -12919,8 +13050,8 @@
                 "uid": "bab73a76-e5dd-11e5-8482-ac72891c3257"
             },
             "land.slthick.ti-sl-hxy-lnd.fx.glb": {
-                "aggregate_status": "under investigation",
-                "version": "v20260629",
+                "aggregate_status": "approved",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.slthick.ti-sl-hxy-lnd.fx.glb",
                 "realm": "land",
@@ -12932,7 +13063,7 @@
             },
             "land.tran.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.tran.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -12944,7 +13075,7 @@
             },
             "land.treeFrac.tavg-u-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.treeFrac.tavg-u-hxy-u.mon.glb",
                 "realm": "land",
@@ -12956,7 +13087,7 @@
             },
             "land.treeFracBdlDcd.tavg-u-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.treeFracBdlDcd.tavg-u-hxy-u.mon.glb",
                 "realm": "land",
@@ -12968,7 +13099,7 @@
             },
             "land.treeFracBdlEvg.tavg-u-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.treeFracBdlEvg.tavg-u-hxy-u.mon.glb",
                 "realm": "land",
@@ -12980,7 +13111,7 @@
             },
             "land.treeFracNdlDcd.tavg-u-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.treeFracNdlDcd.tavg-u-hxy-u.mon.glb",
                 "realm": "land",
@@ -12992,7 +13123,7 @@
             },
             "land.treeFracNdlEvg.tavg-u-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.treeFracNdlEvg.tavg-u-hxy-u.mon.glb",
                 "realm": "land",
@@ -13004,7 +13135,7 @@
             },
             "land.tsl.tavg-sl-hxy-lnd.day.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.tsl.tavg-sl-hxy-lnd.day.glb",
                 "realm": "land",
@@ -13016,7 +13147,7 @@
             },
             "land.tsl.tavg-sl-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.tsl.tavg-sl-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -13040,7 +13171,7 @@
             },
             "land.vegFrac.tavg-u-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.vegFrac.tavg-u-hxy-u.mon.glb",
                 "realm": "land",
@@ -13052,7 +13183,7 @@
             },
             "land.vegHeight.tavg-u-hxy-ng.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.vegHeight.tavg-u-hxy-ng.mon.glb",
                 "realm": "land",
@@ -13064,7 +13195,7 @@
             },
             "land.vegHeight.tavg-u-hxy-tree.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.vegHeight.tavg-u-hxy-tree.mon.glb",
                 "realm": "land",
@@ -13076,7 +13207,7 @@
             },
             "land.vegHeight.tavg-u-hxy-veg.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.vegHeight.tavg-u-hxy-veg.mon.glb",
                 "realm": "land",
@@ -13087,8 +13218,8 @@
                 "uid": "6f6aafaa-9acb-11e6-b7ee-ac72891c3257"
             },
             "land.wetlandCH4.tavg-u-hxy-lnd.mon.glb": {
-                "aggregate_status": "under investigation",
-                "version": "v20260629",
+                "aggregate_status": "approved",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.wetlandCH4.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -13100,7 +13231,7 @@
             },
             "land.wetlandCH4cons.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.wetlandCH4cons.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -13111,8 +13242,8 @@
                 "uid": "8b822918-4a5b-11e6-9cd2-ac72891c3257"
             },
             "land.wetlandCH4prod.tavg-u-hxy-lnd.mon.glb": {
-                "aggregate_status": "under investigation",
-                "version": "v20260629",
+                "aggregate_status": "approved",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.wetlandCH4prod.tavg-u-hxy-lnd.mon.glb",
                 "realm": "land",
@@ -13124,7 +13255,7 @@
             },
             "land.wetlandFrac.tavg-u-hxy-u.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "land.wetlandFrac.tavg-u-hxy-u.mon.glb",
                 "realm": "land",
@@ -13136,7 +13267,7 @@
             },
             "landIce.mrfso.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "under investigation",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "landIce.mrfso.tavg-u-hxy-lnd.mon.glb",
                 "realm": "landIce",
@@ -13148,7 +13279,7 @@
             },
             "landIce.sbl.tavg-u-hxy-lnd.mon.glb": {
                 "aggregate_status": "approved",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "landIce.sbl.tavg-u-hxy-lnd.mon.glb",
                 "realm": "landIce",
@@ -13160,7 +13291,7 @@
             },
             "landIce.sbl.tavg-u-hxy-u.mon.glb": {
                 "aggregate_status": "under investigation",
-                "version": "v20260629",
+                "version": "v20261113",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "landIce.sbl.tavg-u-hxy-u.mon.glb",
                 "realm": "landIce",
@@ -14251,7 +14382,7 @@
                 "uid": "baa52de0-e5dd-11e5-8482-ac72891c3257"
             },
             "ocean.tos.tpt-u-hxy-sea.3hr.glb": {
-                "aggregate_status": "approved",
+                "aggregate_status": "under investigation",
                 "version": "v20260629",
                 "source_id": "CanESM6-0-MR",
                 "cmip7_compound_name": "ocean.tos.tpt-u-hxy-sea.3hr.glb",

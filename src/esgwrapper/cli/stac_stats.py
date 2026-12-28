@@ -5,6 +5,7 @@ Load dict returned by stac search and summarie contents
 
 import argparse
 import json
+import hashlib
 
 from collections import defaultdict, OrderedDict
 from pathlib import Path
@@ -161,6 +162,11 @@ def main():
             d = json.load(f)
             print(f'Loaded validation statuses from:\n  {args.validation_file}')
             variable_status = d['model']
+        # Report file chksum (to confirm which file is being used)
+        with open(args.validation_file, 'rb') as f:
+            chksum_type = 'sha256'
+            chksum = hashlib.file_digest(f, chksum_type).hexdigest()
+            print(f'Validation file chksum: {chksum}')
 
         # Loop over datasets found in the stac search
         other_models = set()
@@ -238,6 +244,20 @@ def main():
             outfile = 'published_older_version.json'
             with open(outfile, 'w') as f:
                 json.dump(published_older_version, f, indent=4)
+                print(f'  Wrote {outfile}')
+            # Get lists of variables by model that were publisehd with an older version
+            published_older_version_by_model = defaultdict(set)
+            for var_name, dataset_ids in published_older_version.items():
+                for dataset_id in dataset_ids:
+                    stac_dataset_info = datasets[dataset_id]
+                    params = convert_stac_params(stac_dataset_info)
+                    model = params['source_id']
+                    published_older_version_by_model[model].add(var_name)
+            for model, var_names in published_older_version_by_model.items():
+                published_older_version_by_model[model] = sorted(var_names)
+            outfile = 'published_older_version_variables.json'
+            with open(outfile, 'w') as f:
+                json.dump(published_older_version_by_model, f, indent=4)
                 print(f'  Wrote {outfile}')
         else:
             print('No published variables have version OLDER than the validation database version')
